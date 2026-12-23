@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" text-anchor="middle">
+<rect x="0" y="0" width="100.5" height="64" fill="#0d0508"/><text x="50" y="36" fill="#fff">#0d0508</text>
+<rect x="100" y="0" width="100.5" height="64" fill="#2a0d0c"/><text x="150" y="36" fill="#fff">#2a0d0c</text>
+<rect x="200" y="0" width="100.5" height="64" fill="#5a2013"/><text x="250" y="36" fill="#fff">#5a2013</text>
+<rect x="300" y="0" width="100.5" height="64" fill="#7c3216"/><text x="350" y="36" fill="#fff">#7c3216</text>
+<rect x="400" y="0" width="100.5" height="64" fill="#a04a20"/><text x="450" y="36" fill="#fff">#a04a20</text>
+<rect x="500" y="0" width="100.5" height="64" fill="#cb7842"/><text x="550" y="36" fill="#000">#cb7842</text>
+<rect x="600" y="0" width="100.5" height="64" fill="#df9c68"/><text x="650" y="36" fill="#000">#df9c68</text>
+<rect x="700" y="0" width="100.5" height="64" fill="#eebe96"/><text x="750" y="36" fill="#000">#eebe96</text>
+<rect x="800" y="0" width="100.5" height="64" fill="#f9dfc4"/><text x="850" y="36" fill="#000">#f9dfc4</text>
+<rect x="0" y="68" width="180.5" height="42" fill="#7a2c14"/><text x="90" y="93" fill="#fff">#7a2c14</text>
+<rect x="180" y="68" width="180.5" height="42" fill="#c25a2a"/><text x="270" y="93" fill="#fff">#c25a2a</text>
+<rect x="360" y="68" width="180.5" height="42" fill="#ee9a5c"/><text x="450" y="93" fill="#000">#ee9a5c</text>
+<rect x="540" y="68" width="180.5" height="42" fill="#ffd0a0"/><text x="630" y="93" fill="#000">#ffd0a0</text>
+<rect x="720" y="68" width="180.5" height="42" fill="#fff4e2"/><text x="810" y="93" fill="#000">#fff4e2</text>
+<rect x="0" y="114" width="300.5" height="42" fill="#7a2c14"/><text x="150" y="139" fill="#fff">#7a2c14</text>
+<rect x="300" y="114" width="300.5" height="42" fill="#280a02"/><text x="450" y="139" fill="#fff">#280a02</text>
+<rect x="600" y="114" width="300.5" height="42" fill="#100401"/><text x="750" y="139" fill="#fff">#100401</text>
+</svg>
