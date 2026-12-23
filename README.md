@@ -61,45 +61,7 @@ In light/dark mode:
 
 <a href="PALETTES.md"><img src="media/palettes-dark.jpg" width="100%" alt="The same nine palettes in dark mode, dark at the top of the page"></a>
 
-The colour codes. In each one: the water from dark to light, the light characters, the dark characters.
-
-`blue`
-
-<img src="media/palettes/blue.svg" width="100%" alt="The colour codes of blue">
-
-`wine`
-
-<img src="media/palettes/wine.svg" width="100%" alt="The colour codes of wine">
-
-`dusk`
-
-<img src="media/palettes/dusk.svg" width="100%" alt="The colour codes of dusk">
-
-`lagoon`
-
-<img src="media/palettes/lagoon.svg" width="100%" alt="The colour codes of lagoon">
-
-`jade`
-
-<img src="media/palettes/jade.svg" width="100%" alt="The colour codes of jade">
-
-`iris`
-
-<img src="media/palettes/iris.svg" width="100%" alt="The colour codes of iris">
-
-`ember`
-
-<img src="media/palettes/ember.svg" width="100%" alt="The colour codes of ember">
-
-`moss`
-
-<img src="media/palettes/moss.svg" width="100%" alt="The colour codes of moss">
-
-`rose`
-
-<img src="media/palettes/rose.svg" width="100%" alt="The colour codes of rose">
-
-[The same codes as text, to copy](PALETTES.md).
+<p align="center"><b><a href="PALETTES.md#the-colour-codes">See color details</a></b></p>
 
 The small dots under the light/dark button let a visitor try every palette, and `?palette=wine` at the end of the address opens the page in that one. For a page in one palette only, set `paletteDots: false`.
 
