@@ -125,5 +125,14 @@ window.COMBINATIONS = {
     strand: ['#b87a3a', '#7a4312'],
     words: { light: { name: '#6e4308', tagline: '#05060f', heading: '#d9a441', projectText: '#f2dfbc', contactText: '#f2dfbc' },
              dark:  { name: '#d9a441', tagline: '#f2dfbc', heading: '#d9a441', projectText: '#f2dfbc', contactText: '#f2dfbc' } }
+  },
+  lantern: { glow: 1,
+    water: { light: [[0, '#eef7fd'], [0.125, '#dcebf6'], [0.25, '#cadfee'], [0.375, '#b8d3e6'], [0.5, '#a6c7de'], [0.625, '#7fa3bd'], [0.75, '#587f9b'], [0.875, '#325b79'], [1, '#0c3857']],
+             dark:  [[0, '#01040a'], [0.125, '#020810'], [0.25, '#030c17'], [0.375, '#04101e'], [0.5, '#051525'], [0.625, '#071c31'], [0.75, '#09243d'], [0.875, '#0b2b49'], [1, '#0d3355']] },
+    body:   ['#a8d2f2', '#164a72'],
+    accent: ['#ffc45c', '#9a4e00'],
+    strand: ['#86aed0', '#3d6c92'],
+    words: { light: { name: '#164a72', tagline: '#05060f', heading: '#ffd48a', projectText: '#dcecf8', contactText: '#dcecf8' },
+             dark:  { name: '#a8d2f2', tagline: '#dcecf8', heading: '#ffc45c', projectText: '#dcecf8', contactText: '#dcecf8' } }
   }
 };
