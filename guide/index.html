@@ -27,8 +27,8 @@
   .side { --in: 21px; position: fixed; z-index: 3; right: 0; top: 50%; transform: translateY(-50%); width: 44px; } .side button { position: relative; display: block; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; } .side svg { position: absolute; top: 14px; right: calc(var(--in) - 8px); width: 16px; height: 16px; filter: drop-shadow(0 0 2px var(--halo)) drop-shadow(0 0 4px var(--halo)); }
   .side .dots button { height: 26px; } .dots span { position: absolute; top: 7px; right: calc(var(--in) - 6px); width: 12px; height: 12px; border-radius: 50%; box-shadow: 0 0 0 1px rgb(255 255 255 / .75), 0 0 4px rgb(0 0 0 / .45); transition: transform .2s; } .dots button:hover span { transform: scale(1.3); } .dots [aria-pressed=true] span { box-shadow: 0 0 0 2px rgb(255 255 255 / .95), 0 0 0 3px rgb(0 0 0 / .55); }
   .day .moon, .night .sun { display: none; } .any svg { transition: transform .3s; } .any:hover svg { transform: rotate(90deg); }
-  @media (max-width: 700px) { h1 { font-size: 84px; } p { max-width: 250px; } .side { --in: 13px; } }
-  @media (max-width: 385px) { h1 { font-size: 72px; } .kin { max-width: calc(100vw - 52px); } :lang(zh) p { max-width: calc(100vw - 72px); } }
+  @media (max-width: 700px) { h1 { font-size: 84px; } p { max-width: 250px; } :lang(zh) p { max-width: calc(100vw - 76px); } .side { --in: 13px; } }
+  @media (max-width: 385px) { h1 { font-size: 72px; } .kin { max-width: calc(100vw - 52px); } }
 </style>
 </head>
 <body>
