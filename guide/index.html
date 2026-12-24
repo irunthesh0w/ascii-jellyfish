@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- © 2026 @irunthesh0w · CC BY-NC 4.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jellyfish guide</title><link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=IBM+Plex+Mono:wght@400&family=Noto+Sans+SC:wght@400;900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { position: relative; margin: 0; height: 400vh; min-height: 2240px; overflow-x: hidden; font: 13px/1.9 "IBM Plex Mono", "Noto Sans SC", monospace; letter-spacing: .06em; background: #02040b; }
+  #sea { position: fixed; inset: 0; width: 100vw; height: 100vh; }
+  section { position: relative; height: 100vh; min-height: 560px; }
+  section > div { position: absolute; left: clamp(24px, 7vw, 88px); }
+  .name { bottom: clamp(56px, 12vh, 140px); } .next { top: 34%; }
+  h1 { margin: 0; font: 900 clamp(84px, 15.3vw, 196px)/.82 "Archivo", "Noto Sans SC", sans-serif; letter-spacing: -.045em; opacity: .62; }
+  h2 { margin: 0 0 14px; font: 900 22px "Archivo", "Noto Sans SC", sans-serif; letter-spacing: -.02em; } p { margin: 24px 0 0; } .next p { margin: 0; } .next p + h2 { margin-top: 38px; } p { max-width: min(46ch, calc(100vw - 48px)); }
+  .kin { display: grid; grid-template-columns: max-content auto; gap: 0 22px; margin: 16px 0 0; line-height: 1.7; } .kin dt { opacity: .7; } .kin dd { margin: 0; }
+  :lang(zh) h1 { font-size: clamp(68px, 11vw, 150px); line-height: 1.02; letter-spacing: -.02em; } :lang(zh) h2 { letter-spacing: 0; } :lang(zh) p { max-width: min(30em, calc(100vw - 48px)); }
+  @media (max-height: 760px) { h1 { font-size: clamp(60px, min(15.3vw, 20vh), 196px); } :lang(zh) h1 { font-size: clamp(56px, min(11vw, 16vh), 150px); } }
+  #kinds { position: relative; } #pages button { display: flex; align-items: center; gap: 7px; min-height: 32px; padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; white-space: nowrap; cursor: pointer; }
+  #kinds > button svg { width: 9px; height: 6px; transition: transform .2s; } #kinds > button[aria-expanded=true] svg { transform: rotate(180deg); } #lang svg { width: 18px; height: 20px; }
+  #kinds ul { position: absolute; right: 0; top: 38px; margin: 0; padding: 6px; list-style: none; border-radius: 8px; background: rgb(8 10 18 / .92); max-height: calc(100vh - 90px); overflow: auto; } #kinds ul[hidden] { display: none; }
+  #kinds a { display: block; min-width: 150px; padding: 11px 16px; border-radius: 5px; color: #e8ecf6; text-decoration: none; white-space: nowrap; } #kinds a:hover, #kinds a[aria-current] { background: rgb(255 255 255 / .16); }
+  #lang i { font-style: normal; padding: 5px 7px; border-radius: 5px; opacity: .6; } #lang i.on { opacity: 1; font-weight: 600; background: color-mix(in srgb, currentColor 24%, transparent); } #lang > span { display: flex; align-items: center; gap: 2px; }
+  [hidden] { display: none !important; } :focus-visible { outline: 1px solid currentColor; outline-offset: 3px; } a { color: inherit; }
+  #pages { position: fixed; z-index: 4; top: 16px; right: 28px; display: flex; align-items: center; gap: 24px; font-size: 12px; }
+  .side { --in: 21px; position: fixed; z-index: 3; right: 0; top: 50%; transform: translateY(-50%); width: 44px; } .side button { position: relative; display: block; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; } .side svg { position: absolute; top: 14px; right: calc(var(--in) - 8px); width: 16px; height: 16px; filter: drop-shadow(0 0 2px var(--halo)) drop-shadow(0 0 4px var(--halo)); }
+  .side .dots button { height: 26px; } .dots span { position: absolute; top: 7px; right: calc(var(--in) - 6px); width: 12px; height: 12px; border-radius: 50%; box-shadow: 0 0 0 1px rgb(255 255 255 / .75), 0 0 4px rgb(0 0 0 / .45); transition: transform .2s; } .dots button:hover span { transform: scale(1.3); } .dots [aria-pressed=true] span { box-shadow: 0 0 0 2px rgb(255 255 255 / .95), 0 0 0 3px rgb(0 0 0 / .55); }
+  .day .moon, .night .sun { display: none; } .any svg { transition: transform .3s; } .any:hover svg { transform: rotate(90deg); }
+  @media (max-width: 700px) { h1 { font-size: 84px; } p { max-width: 250px; } .side { --in: 13px; } }
+  @media (max-width: 385px) { h1 { font-size: 72px; } .kin { max-width: calc(100vw - 52px); } :lang(zh) p { max-width: calc(100vw - 72px); } }
+</style>
+</head>
+<body>
+<canvas id="sea" aria-hidden="true"></canvas>
+<nav id="pages">
+  <div id="kinds"><button type="button" aria-expanded="false" aria-controls="links"><span></span><svg viewBox="0 0 9 6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M1 1l3.500 3.500L8 1"/></svg></button><ul id="links" hidden></ul></div>
+  <button type="button" id="lang"><svg viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 9.5a7 7 0 0 1 14 0c0 1.3-1.6 1.5-2.3.4-.8 1.200-2.300 1.200-3.100 0-.5 1-2.700 1-3.200 0-.8 1.200-2.300 1.200-3.100 0C3.600 11 2 10.800 2 9.500ZM5 13c-1 2 1 3 0 5.500M9 13c-1 2 1 3.500 0 6M13 13c-1 2 1 3 0 5.500"/></svg><span><i data-lang="en">EN</i>/<i data-lang="zh">CH</i></span></button></nav>
+<main>
+  <section></section>
+  <section><div class="name"><h1></h1><p class="tag">The first jellyfish is on its way.</p><dl class="kin"></dl></div></section>
+  <section><div class="next built" id="live"></div></section>
+  <section><div class="next contact" id="food"></div></section>
+</main>
+<div class="side">
+  <button class="mode" type="button"><svg class="sun" viewBox="0 0 14 14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><circle cx="7" cy="7" r="2.3" fill="currentColor"/><path d="M7 .9v1.4M7 11.7v1.4M.9 7h1.4M11.7 7h1.4M2.7 2.7l1 1M10.3 10.3l1 1M2.7 11.3l1-1M10.3 3.7l1-1"/></svg><svg class="moon" viewBox="0 0 14 14" aria-hidden="true"><path d="M11.900 8.700A5.300 5.300 0 1 1 5.600 1.900a4.300 4.300 0 0 0 6.300 6.800z" fill="currentColor"/></svg></button>
+  <div class="dots" role="group"></div>
+  <button class="any" type="button"><svg viewBox="0 0 14 14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"><rect x="1.500" y="1.500" width="11" height="11" rx="2.500"/><g fill="currentColor" stroke="none"><circle cx="4.600" cy="4.600" r="1.100"/><circle cx="9.400" cy="4.600" r="1.100"/><circle cx="7" cy="7" r="1.100"/><circle cx="4.600" cy="9.400" r="1.100"/><circle cx="9.400" cy="9.400" r="1.100"/></g></svg></button>
+</div>
+<script src="js/combinations.js"></script>
+<script src="js/species.js"></script>
+<script src="js/sea.min.js"></script>
+</body>
+</html>
