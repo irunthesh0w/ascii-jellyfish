@@ -10,7 +10,8 @@ window.JELLYFISH = {
   handle: '@irunthesh0w',                         // the small upright word on the left
   menu: [
     { text: 'About', link: '#about' },
-    { text: 'Things I built', link: '#built' }
+    { text: 'Things I built', link: '#built' },
+    { text: 'Jellyfish', link: 'guide/' }
   ],
   projects: {
     heading: 'Projects',
