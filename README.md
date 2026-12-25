@@ -23,6 +23,7 @@ Full videos: [light](media/jellyfish-light.mp4) · [dark](media/jellyfish-dark.m
 
 - [Features](#features)
 - [The page](#the-page)
+- [Jellyfish guide](#jellyfish-guide)
 - [Quick start](#quick-start)
 - [Make it yours](#make-it-yours)
 - [Palettes](#palettes)
@@ -47,6 +48,22 @@ Four screens, from top to end: the bell, your name, your projects and your conta
 <p align="center">
   <img src="media/screens.jpg" width="640" alt="The page's four screens stacked from top to end: light mode on the left, dark mode on the right">
 </p>
+
+## Jellyfish guide
+
+Seven real kinds of jellyfish, one page each: what it is, where it lives, how it eats and whether it stings. In English and Chinese.
+
+<p align="center">
+  <a href="https://irunthesh0w.github.io/ascii-jellyfish/guide/"><img src="media/guide.webp" width="100%" alt="Seven moving jellyfish made of text characters: moon jelly, spotted jelly and umbrella jelly above; Amakusa jelly, sea nettle, elegant jelly and Atlantic sea nettle below"></a>
+</p>
+
+<p align="center"><b><a href="https://irunthesh0w.github.io/ascii-jellyfish/guide/">Open the guide</a></b></p>
+
+- **Each swims in its own way**, always upward, and has three or four colours of its own.
+- **The dice** picks a random jellyfish in one of its colours.
+- **To leave it out of your copy**, delete the `guide/` folder and the `Jellyfish` line of `menu` in [`config.js`](config.js).
+
+More in the [guide's own README](guide/README.md).
 
 ## Quick start
 
@@ -176,6 +193,7 @@ Once you have clicked the light/dark button, the browser remembers that choice. 
 - No analytics, no ads and no cookies.
 - The light or dark choice is kept in the visitor's own browser.
 - The fonts, Archivo and IBM Plex Mono, are loaded from Google Fonts. Nothing else comes from another site.
+- The guide also keeps the chosen language in the browser, and loads one more font from Google Fonts, Noto Sans SC.
 
 ## Project structure
 
@@ -190,6 +208,7 @@ ascii-jellyfish/
 │   ├── page.js           # Puts config.js into the page
 │   └── jellyfish.min.js  # The engine that draws the jellyfish, minified
 ├── assets/               # The jellyfish rendered in Blender, and its tentacle paths
+├── guide/                # The jellyfish guide, a page of its own
 └── media/                # The pictures and videos in this README
 ```
 
