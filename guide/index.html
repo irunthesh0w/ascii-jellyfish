@@ -21,6 +21,7 @@
   #kinds > button svg { width: 9px; height: 6px; transition: transform .2s; } #kinds > button[aria-expanded=true] svg { transform: rotate(180deg); } #lang svg { width: 18px; height: 20px; }
   #kinds ul { position: absolute; right: 0; top: 38px; margin: 0; padding: 6px; list-style: none; border-radius: 8px; background: rgb(8 10 18 / .92); max-height: calc(100vh - 90px); overflow: auto; } #kinds ul[hidden] { display: none; }
   #kinds a { display: block; min-width: 150px; padding: 11px 16px; border-radius: 5px; color: #e8ecf6; text-decoration: none; white-space: nowrap; } #kinds a:hover, #kinds a[aria-current] { background: rgb(255 255 255 / .16); }
+  #kinds li:last-child { margin-top: 6px; padding-top: 6px; border-top: 1px solid rgb(255 255 255 / .16); }
   #lang i { font-style: normal; padding: 5px 7px; border-radius: 5px; opacity: .6; } #lang i.on { opacity: 1; font-weight: 600; background: color-mix(in srgb, currentColor 24%, transparent); } #lang > span { display: flex; align-items: center; gap: 2px; }
   [hidden] { display: none !important; } :focus-visible { outline: 1px solid currentColor; outline-offset: 3px; } a { color: inherit; }
   #pages { position: fixed; z-index: 4; top: 16px; right: 28px; display: flex; align-items: center; gap: 24px; font-size: 12px; }

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- © 2026 @irunthesh0w · CC BY-NC 4.0 -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Jellyfish encyclopedia</title><link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=IBM+Plex+Mono:wght@400&family=Noto+Sans+SC:wght@400;900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; } body { margin: 0; background: #050607; color: #aeb8c2; font: 13px/1.8 "IBM Plex Mono", "Noto Sans SC", monospace; letter-spacing: .03em; } canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; }
+  h1, h2 { margin: 0; font-family: "Archivo", "Noto Sans SC", sans-serif; font-weight: 900; letter-spacing: -.02em; color: #eef2f5; } :lang(zh) h1, :lang(zh) h2 { letter-spacing: 0; } p { margin: 0; } i { color: #d5dde4; } a { color: inherit; } :focus-visible { outline: 1px solid #fff; outline-offset: 5px; } [hidden] { display: none !important; }
+  nav { position: fixed; z-index: 2; top: 16px; right: 28px; display: flex; align-items: center; gap: 24px; font-size: 12px; } nav a, nav button { display: flex; align-items: center; min-height: 32px; padding: 0; border: 0; background: none; color: #eef2f5; font: inherit; letter-spacing: .06em; text-decoration: none; cursor: pointer; } nav b { font-weight: 400; padding: 1px 7px; border-radius: 5px; opacity: .6; } nav b.on { opacity: 1; background: rgb(255 255 255 / .22); }
+  main { position: relative; } .all main { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 40px 28px; padding: 72px clamp(20px, 4vw, 56px) 80px; } .all article > a { display: block; text-decoration: none; } .all .tank { height: 460px; } .all h2 { margin: 12px 0 2px; font-size: 21px; line-height: 1.2; }
+  .one .tank { position: sticky; top: 0; height: 100vh; } .one .words { position: relative; margin-top: -100vh; padding: 0 0 12vh clamp(24px, 7vw, 88px); } .one section { max-width: min(44ch, 38vw); padding-top: 9vh; } .one section:first-child { display: flex; flex-direction: column; justify-content: flex-end; min-height: 100vh; padding: 80px 0 10vh; } .one section p { white-space: pre-line; }
+  h1 { font-size: clamp(40px, 6vw, 84px); line-height: .95; margin-bottom: 18px; } :lang(zh) h1 { font-size: clamp(36px, 4.6vw, 64px); line-height: 1.1; } .one h2 { font-size: 22px; margin-bottom: 12px; } dl { display: grid; grid-template-columns: max-content auto; gap: 0 22px; margin: 18px 0 0; line-height: 1.7; } dt { opacity: .7; } dd { margin: 0; } .small { font-size: 12px; } .small p + p { margin-top: 10px; } .small a { overflow-wrap: anywhere; }
+  @media (max-width: 900px) { nav { right: 20px; } .one .tank { position: relative; height: 70vh; } .one .words { margin: 0; padding: 0 20px 60px; } .one section { max-width: 34em; padding-top: 44px; } .one section:first-child { display: block; min-height: 0; padding: 0; } }
+</style></head>
+<body><canvas aria-hidden="true"></canvas><nav><a id="back"></a><button type="button" id="lang"><span><b data-lang="en">EN</b>/<b data-lang="zh">CH</b></span></button></nav><main></main>
+<script src="js/species.js"></script>
+<script src="js/encyclopedia.min.js"></script>
+</body></html>
