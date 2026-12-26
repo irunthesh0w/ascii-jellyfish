@@ -25,7 +25,23 @@ window.NAMES_ZH = {
  "Turritopsis": "灯塔水母属",
  "Craspedacusta": "桃花水母属",
  "Pelagia": "游水母属",
- "Periphylla": "盖缘水母属"
+ "Periphylla": "盖缘水母属",
+ "Cubozoa": "立方水母纲",
+ "Rhizostomeae": "根口水母目",
+ "Carybdeida": "灯水母目",
+ "Chirodropida": "箱形水母目",
+ "Cepheidae": "皇冠水母科",
+ "Rhizostomatidae": "根口水母科",
+ "Catostylidae": "端棍水母科",
+ "Stomolophidae": "口冠水母科",
+ "Chirodropidae": "箱形水母科",
+ "Atollidae": "领状水母科",
+ "Catostylus": "端棍水母属",
+ "Rhopilema": "海蜇属",
+ "Stomolophus": "口冠水母属",
+ "Chironex": "箱形水母属",
+ "Chrysaora": "金水母属",
+ "Atolla": "环冠水母属"
 };
 window.SPECIES = [
  {
@@ -194,6 +210,458 @@ window.SPECIES = [
    "https://ns-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=131843",
    "https://inverts.wallawalla.edu/Cnidaria/Class-Hydrozoa/Hydromedusae/Aglantha_digitale.html",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117849"
+  ]
+ },
+ {
+  "id": "atolla",
+  "latin": "Atolla wyvillei",
+  "en": "Atolla jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 150
+   },
+   "ratio": {
+    "value": 0.24,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 22
+   },
+   "colour": {
+    "value": "dark reddish brown"
+   }
+  },
+  "aphia": 135282,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Coronatae",
+   "Atollidae",
+   "Atolla",
+   "Atolla wyvillei"
+  ],
+  "words": {
+   "en": {
+    "name": "Atolla jellyfish",
+    "tagline": "A flat, deep red disc up to 150 mm across, with a deep groove like a moat around its middle. It has about 22 short tentacles, and one that is much longer than all the rest.",
+    "live": "In the deep sea all over the world, most often 1,000 to 4,000 m down, where no sunlight reaches.\n\nWhen something attacks it, rings of blue light run around its body. This may call a bigger hunter to chase the attacker away, so it is nicknamed the alarm jellyfish.",
+    "eat": "Crustaceans and whatever drifts by. It may leave its one long tentacle out like a fishing line to catch them.",
+    "toxic": "Our sources do not mention anyone being hurt, and none says it is harmless. It lives far below where people swim.",
+    "colour": "dark reddish brown"
+   },
+   "zh": {
+    "name": "礁环冠水母",
+    "tagline": "扁扁的深红色圆盘，最宽 150 毫米，中间一圈深沟，像护城河。它有大约 22 根短触手，其中一根比别的长得多。",
+    "live": "全世界的深海，大多在 1,000 到 4,000 米深、阳光照不到的地方。\n\n受到攻击时，一圈圈蓝光在它身上跑动。这可能会引来更大的猎手赶走攻击者，所以它有个外号叫“警报水母”。",
+    "eat": "甲壳动物和漂过身边的东西。它可能把那根长触手放在外面，像钓鱼线一样等猎物。",
+    "toxic": "我们用的资料没有提到有人被它蜇伤，也没有说它完全无害。它住的地方比人游泳的地方深得多。",
+    "colour": "深红褐色"
+   }
+  },
+  "draw": {
+   "view": 17,
+   "beat": 3,
+   "groove": 0.6,
+   "lobes": 22,
+   "lap": 0.14,
+   "bell": {
+    "colour": "#c22a1c",
+    "light": 2.5
+   },
+   "crown": {
+    "to": 0.5,
+    "rise": 0.07,
+    "colour": "#8e1710",
+    "light": 0.13
+   },
+   "tentacles": {
+    "length": 0.95,
+    "colour": "#ff8f7a",
+    "light": 1.6,
+    "width": 2,
+    "flare": 0.55,
+    "stiff": 1,
+    "uneven": 0.2,
+    "one": 3
+   },
+   "mouth": {
+    "length": 0.55,
+    "radius": 0.26,
+    "colour": "#a3180f",
+    "light": 0.1
+   }
+  },
+  "sources": [
+   "https://ns-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=131575",
+   "https://sat-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=25663",
+   "https://en.wikipedia.org/wiki/Atolla_wyvillei",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135282"
+  ]
+ },
+ {
+  "id": "carukia",
+  "latin": "Carukia barnesi",
+  "en": "Irukandji jellyfish",
+  "group": "Cubozoa",
+  "facts": {
+   "width_mm": {
+    "value": 20
+   },
+   "ratio": {
+    "value": 1.25
+   },
+   "tentacles": {
+    "value": 4
+   },
+   "colour": {
+    "value": "clear, colourless"
+   }
+  },
+  "aphia": 289574,
+  "kin": [
+   "Cnidaria",
+   "Cubozoa",
+   "Carybdeida",
+   "Carukiidae",
+   "Carukia",
+   "Carukia barnesi"
+  ],
+  "words": {
+   "en": {
+    "name": "Irukandji jellyfish",
+    "tagline": "A clear box about 20 mm wide and 25 mm tall, small enough to miss in open water. One tentacle hangs from each of its four corners, from 5 to 50 cm long.",
+    "live": "Near northern Australia. Most stings are reported there in the warm summer season.\n\nIt is a fast and agile swimmer.",
+    "eat": "When young, small animals without a backbone, such as crustaceans; when grown, fish. Its venom changes as its food changes. The tentacles shorten to bring the catch to the mouth inside the bell.",
+    "toxic": "Yes, very. Its sting can bring on Irukandji syndrome: severe pain in the back, chest and belly, cramps, sickness, sweating, high blood pressure and trouble breathing. It needs a doctor at once.",
+    "colour": "clear, colourless"
+   },
+   "zh": {
+    "name": "伊鲁坎吉水母",
+    "tagline": "一个透明的小盒子，宽约 20 毫米，高 25 毫米，在开阔的水里很容易看漏。四个角各垂着一根触手，长 5 到 50 厘米。",
+    "live": "澳大利亚北部附近，大多数蜇伤都是夏天在那里报告的。\n\n它游得又快又灵活。",
+    "eat": "小时候吃甲壳动物这类没有脊椎的小动物，长大后吃鱼，毒液也跟着食物改变。触手缩短，把猎物送到伞里面的嘴边。",
+    "toxic": "有，而且很毒。被它蜇伤可能引起“伊鲁坎吉综合征”：背、胸、腹剧痛，抽筋，恶心，出汗，血压升高，呼吸困难。需要马上看医生。",
+    "colour": "透明无色",
+    "note": "“伊鲁坎吉”是英文名 Irukandji 的音译，来自澳大利亚的一个原住民族；资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 8,
+   "beat": 2.1,
+   "box": 0.8,
+   "lobes": 4,
+   "lap": 0.02,
+   "bell": {
+    "colour": "#dfeaf0",
+    "light": 1.9
+   },
+   "warts": {
+    "count": 46,
+    "colour": "#ffb3a8",
+    "light": 0.8
+   },
+   "eyes": {
+    "count": 4,
+    "at": 0.8,
+    "colour": "#ffffff",
+    "light": 1.5,
+    "size": 2
+   },
+   "tentacles": {
+    "corners": 4,
+    "length": 3,
+    "colour": "#f2f6fa",
+    "light": 1.7,
+    "width": 1.5,
+    "flare": 0.15,
+    "uneven": 0.12,
+    "beads": 0.085,
+    "stalk": {
+     "length": 0.4,
+     "width": 4.5,
+     "colour": "#eaf4fb",
+     "light": 0.75,
+     "flare": 0.6
+    }
+   },
+   "mouth": {
+    "length": 0.6,
+    "radius": 0.11,
+    "colour": "#ffffff",
+    "light": 0.1
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carukia_barnesi",
+   "https://animaldiversity.org/accounts/Carukia_barnesi/",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289574"
+  ]
+ },
+ {
+  "id": "catostylus",
+  "latin": "Catostylus mosaicus",
+  "en": "Blue blubber",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 300
+   },
+   "ratio": {
+    "value": 0.52
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 8
+   },
+   "colour": {
+    "value": "bright blue"
+   }
+  },
+  "aphia": 220491,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Rhizostomeae",
+   "Catostylidae",
+   "Catostylus",
+   "Catostylus mosaicus"
+  ],
+  "words": {
+   "en": {
+    "name": "Blue blubber",
+    "tagline": "A round, mushroom-shaped bell up to 30 cm across, over eight short, chunky arms. It can be bright blue, creamy white or brownish yellow. It beats in short, sharp pulses.",
+    "live": "Along the coast of eastern Australia: harbours, estuaries and shallow bays, in water less than 30 m deep. It is mostly seen from summer to autumn, sometimes in huge numbers.",
+    "eat": "Larvae and small crustaceans. Stinging cells on the arms catch them, and many small mouths along the arms swallow them.",
+    "toxic": "A little. It can irritate the skin mildly, but it is not seen as a real danger to people.",
+    "colour": "bright blue"
+   },
+   "zh": {
+    "name": "马赛克水母",
+    "tagline": "圆圆的、像蘑菇一样的伞，最宽 30 厘米，下面是八条又短又粗的口腕。它可以是亮蓝色、奶白色或黄褐色。跳动又短又急。",
+    "live": "澳大利亚东部沿海：港口、河口和浅湾，水深不到 30 米。主要在夏天到秋天出现，有时数量非常多。",
+    "eat": "幼体和小型甲壳动物。口腕上的刺细胞抓住它们，再由口腕上许多小小的嘴吃进去。",
+    "toxic": "有一点。可能让皮肤轻微发炎，但一般认为对人没有大的危险。",
+    "colour": "亮蓝色"
+   }
+  },
+  "draw": {
+   "view": 0,
+   "beat": 2.1,
+   "lobes": 16,
+   "lap": 0.05,
+   "bell": {
+    "colour": "#3f86ff",
+    "light": 2
+   },
+   "arms": {
+    "thick": 1,
+    "count": 8,
+    "at": 0.3,
+    "flare": 0.3,
+    "length": 2.2,
+    "width": 0.27,
+    "taper": 1,
+    "frill": 54,
+    "colour": "#a9ccff",
+    "light": 0.15
+   }
+  },
+  "sources": [
+   "https://australian.museum/learn/animals/jellyfish/jelly-blubber/",
+   "https://en.wikipedia.org/wiki/Catostylus_mosaicus",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220491"
+  ]
+ },
+ {
+  "id": "chironex",
+  "latin": "Chironex fleckeri",
+  "en": "Australian box jellyfish",
+  "group": "Cubozoa",
+  "facts": {
+   "width_mm": {
+    "value": 160
+   },
+   "ratio": {
+    "value": 1,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 60
+   },
+   "colour": {
+    "value": "pale blue, almost see-through"
+   }
+  },
+  "aphia": 289593,
+  "kin": [
+   "Cnidaria",
+   "Cubozoa",
+   "Chirodropida",
+   "Chirodropidae",
+   "Chironex",
+   "Chironex fleckeri"
+  ],
+  "words": {
+   "en": {
+    "name": "Australian box jellyfish",
+    "tagline": "A pale blue, almost invisible box, usually about 16 cm wide. From each of its four corners trails a bunch of 15 tentacles, which can stretch to 3 m when it hunts. It has 24 eyes.",
+    "live": "In coastal water from northern Australia and New Guinea to the Philippines and Vietnam. It breeds in rivers and mangrove channels.\n\nIt hunts by day and has been seen resting on the sea floor at night.",
+    "eat": "Prawns and small fish. Its strong venom stops them at once, so they cannot tear the soft tentacles. Then the tentacles bring them to the bell.",
+    "toxic": "Extremely. It has been called the most lethal jellyfish in the world. At least 64 people have died in Australia since the first report in 1883, and a bad sting can kill within minutes. Stay out of the water where warning signs are up.",
+    "colour": "pale blue, almost see-through"
+   },
+   "zh": {
+    "name": "澳大利亚箱形水母",
+    "tagline": "一个淡蓝色、几乎看不见的方盒子，通常宽约 16 厘米。四个角各拖着一束 15 根触手，捕食时能伸到 3 米长。它有 24 只眼睛。",
+    "live": "从澳大利亚北部和新几内亚到菲律宾、越南的沿海。它在河流和红树林水道里繁殖。\n\n它白天捕食，有人看到它晚上在海底休息。",
+    "eat": "虾和小鱼。很强的毒液让猎物马上停下来，扯不坏它柔软的触手。然后触手把猎物送到伞边。",
+    "toxic": "非常毒。有人称它是世界上最致命的水母。从 1883 年第一份报告以来，澳大利亚至少有 64 人因它死亡，严重的蜇伤几分钟内就能致命。看到警告牌的地方不要下水。",
+    "colour": "淡蓝色，几乎透明"
+   }
+  },
+  "draw": {
+   "view": 10,
+   "beat": 2.3,
+   "box": 1,
+   "lobes": 4,
+   "lap": 0.02,
+   "bell": {
+    "colour": "#8fc6ff",
+    "light": 1.9
+   },
+   "eyes": {
+    "count": 4,
+    "at": 0.8,
+    "colour": "#ffffff",
+    "light": 1.6,
+    "size": 2
+   },
+   "tentacles": {
+    "corners": 4,
+    "length": 2.8,
+    "colour": "#a9c4f5",
+    "light": 0.6,
+    "width": 1,
+    "flare": 0.5,
+    "fan": 3.4,
+    "hold": 0.75,
+    "reach": 0.8,
+    "uneven": 0.5,
+    "stalk": {
+     "length": 0.4,
+     "width": 5,
+     "colour": "#a8d4ff",
+     "light": 0.6,
+     "flare": 0.9
+    }
+   },
+   "mouth": {
+    "length": 0.55,
+    "radius": 0.13,
+    "colour": "#d6e8ff",
+    "light": 0.13
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chironex_fleckeri",
+   "https://animaldiversity.org/accounts/Chironex_fleckeri/",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289593"
+  ]
+ },
+ {
+  "id": "cotylorhiza",
+  "latin": "Cotylorhiza tuberculata",
+  "en": "Fried egg jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 350
+   },
+   "ratio": {
+    "value": 0.22,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 8
+   },
+   "colour": {
+    "value": "yellow-orange dome, paler disc, purple and blue buttons"
+   }
+  },
+  "aphia": 135297,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Rhizostomeae",
+   "Cepheidae",
+   "Cotylorhiza",
+   "Cotylorhiza tuberculata"
+  ],
+  "words": {
+   "en": {
+    "name": "Fried egg jellyfish",
+    "tagline": "It looks like a fried egg: a smooth yellow-orange dome in the middle of a paler, flat disc about 35 cm across. The short, frilly arms underneath end in purple or blue buttons.",
+    "live": "In the Mediterranean, the Aegean and the Adriatic, often just below the surface. Adults are around mostly from July to November.\n\nTiny algae live inside its body. They make food from sunlight and share it with the jellyfish.",
+    "eat": "Tiny drifting plants and animals, which it takes in through its arms. The algae inside it give it extra food.",
+    "toxic": "Hardly. Its sting has very little or no effect on people, but it can make sensitive skin itch.",
+    "colour": "yellow-orange dome, paler disc, purple and blue buttons"
+   },
+   "zh": {
+    "name": "地中海煎蛋水母",
+    "tagline": "看起来就像一个煎蛋：中间是光滑的橙黄色圆顶，四周是颜色更浅的扁盘，宽约 35 厘米。下面短短的、带褶边的口腕，末端是紫色或蓝色的小圆扣。",
+    "live": "地中海、爱琴海和亚得里亚海，常常就在水面下。成体主要出现在 七月到十一月。\n\n它的身体里住着很小的藻类，藻类用阳光制造养分，分给水母。",
+    "eat": "水里漂着的微小植物和动物，用口腕吃进去。身体里的藻类也会给它补充养分。",
+    "toxic": "几乎没有。它的蜇刺对人作用很小，甚至没有作用，但皮肤敏感的人可能会发痒。",
+    "colour": "橙黄色圆顶，浅色扁盘，紫色和蓝色的小圆扣",
+    "note": "“煎蛋水母”也用来叫另一种水母（Phacellophora camtschatica）；这个名字是我们按英文名和它的产地合起来叫的，资料库里还没有找到通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 33,
+   "beat": 2.9,
+   "lobes": 16,
+   "lap": 0.1,
+   "bell": {
+    "colour": "#e6d3a0",
+    "light": 1.7
+   },
+   "crown": {
+    "to": 0.42,
+    "rise": 0.22,
+    "colour": "#ff9d1c",
+    "light": 0.34
+   },
+   "arms": {
+    "thick": 1,
+    "count": 8,
+    "at": 0.3,
+    "length": 1.05,
+    "width": 0.15,
+    "flare": 0.35,
+    "colour": "#e9dcb4",
+    "light": 0.09,
+    "buttons": {
+     "each": 7,
+     "from": 0.55,
+     "colour": "#a77bff",
+     "other": "#5f8dff",
+     "light": 1.5,
+     "size": 2
+    }
+   }
+  },
+  "sources": [
+   "https://oceana.org/marine-life/fried-egg-jellyfish/",
+   "https://en.wikipedia.org/wiki/Rhizostomeae",
+   "https://meduseo.com/en/species/cotylorhiza-tuberculata",
+   "https://en.wikipedia.org/wiki/Cotylorhiza_tuberculata",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135297"
   ]
  },
  {
@@ -444,6 +912,189 @@ window.SPECIES = [
   ]
  },
  {
+  "id": "hysoscella",
+  "latin": "Chrysaora hysoscella",
+  "en": "Compass jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 200
+   },
+   "ratio": {
+    "value": 0.34,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 24
+   },
+   "colour": {
+    "value": "yellowish white with brown marks"
+   }
+  },
+  "aphia": 135304,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Semaeostomeae",
+   "Pelagiidae",
+   "Chrysaora",
+   "Chrysaora hysoscella"
+  ],
+  "words": {
+   "en": {
+    "name": "Compass jellyfish",
+    "tagline": "A yellowish-white saucer, usually 15 to 25 cm wide, with a brown spot in the middle and 16 brown V-shapes around it, like the face of a compass. It has 24 tentacles in groups of three and four long, frilly arms.",
+    "live": "Near the coast in the northeast Atlantic, the North Sea and the Mediterranean, mostly close to the surface and rarely deeper than 30 m.\n\nEach one starts its adult life as a male and later becomes a female.",
+    "eat": "Copepods, the eggs of crustaceans, young fish and arrow worms. The tentacles stun them, and the arms carry them to the mouth.",
+    "toxic": "Yes. The sting is painful; burning and redness can last for several hours.",
+    "colour": "yellowish white with brown marks"
+   },
+   "zh": {
+    "name": "罗盘水母",
+    "tagline": "黄白色的碟子，通常宽 15 到 25 厘米，中间一个褐色圆点，周围有 16 个褐色的 V 形花纹，像罗盘的盘面。它有 24 根触手，三根一组，还有四条长长的、带褶边的口腕。",
+    "live": "东北大西洋、北海和地中海的近岸，大多靠近水面，很少深过 30 米。\n\n每一只成年时先是雄性，后来变成雌性。",
+    "eat": "桡足类、甲壳动物的卵、小鱼和箭虫。触手先把它们麻痹，再由口腕送到嘴边。",
+    "toxic": "有。被蜇会很疼，灼痛和发红可能持续几个小时。",
+    "colour": "黄白色，带褐色花纹",
+    "note": "这个中文名是我们按英文名 compass jellyfish（罗盘水母）起的，资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 26,
+   "beat": 3.3,
+   "lobes": 16,
+   "lap": 0.09,
+   "bell": {
+    "colour": "#f0dcae",
+    "light": 1.45
+   },
+   "marks": {
+    "count": 16,
+    "from": 0.26,
+    "to": 0.93,
+    "spread": 0.13,
+    "spot": 0.17,
+    "colour": "#c4581c",
+    "light": 1.5,
+    "width": 1.3
+   },
+   "tentacles": {
+    "slots": 32,
+    "length": 1.9,
+    "colour": "#e8a56a",
+    "light": 1,
+    "width": 1.2,
+    "uneven": 0.3
+   },
+   "arms": {
+    "count": 4,
+    "length": 3,
+    "width": 0.26,
+    "colour": "#ffe6bf",
+    "light": 0.34
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chrysaora_hysoscella",
+   "https://ns-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=131589",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135304"
+  ]
+ },
+ {
+  "id": "nemopilema",
+  "latin": "Nemopilema nomurai",
+  "en": "Nomura's jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 2000
+   },
+   "ratio": {
+    "value": 0.5,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 8
+   },
+   "colour": {
+    "value": "see-through white; pink to reddish arms"
+   }
+  },
+  "aphia": 290453,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Rhizostomeae",
+   "Rhizostomatidae",
+   "Nemopilema",
+   "Nemopilema nomurai"
+  ],
+  "words": {
+   "en": {
+    "name": "Nomura's jellyfish",
+    "tagline": "One of the biggest jellyfish in the world: up to 2 m across and up to 200 kg, wider than most people are tall. The body is whitish and see-through, with pink or reddish arms.",
+    "live": "In the Yellow Sea and the East China Sea; currents carry some through the Tsushima Strait towards Japan. It can grow from the size of a grain of rice to more than 1.8 m wide in six months.\n\nIn 2009 a 10-tonne fishing boat tipped over while its crew pulled up a net full of them. All three were rescued.",
+    "eat": "Mostly tiny drifting animals at every age, and larger fish as it grows. Swordfish, tuna, sunfish and leatherback turtles eat it.",
+    "toxic": "Yes. A sting can bring itching, swelling and sharp pain, and in severe cases it can cause death.",
+    "colour": "see-through white; pink to reddish arms"
+   },
+   "zh": {
+    "name": "野村水母",
+    "tagline": "世界上最大的水母之一：最宽 2 米，最重 200 公斤，比大多数人的身高还宽。身体是半透明的白色，口腕粉红或偏红。",
+    "live": "黄海和东海，有些会随海流穿过对马海峡漂向日本。它能在六个月里从一粒米那么大长到宽 1.8 米以上。\n\n2009 年，一艘 10 吨的渔船在拉起满满一网这种水母时翻了船，船上三个人都获救了。",
+    "eat": "一生主要吃微小的浮游动物，长大后也吃更大的鱼。剑鱼、金枪鱼、翻车鱼和棱皮龟会吃它。",
+    "toxic": "有。被蜇后会发痒、肿胀、剧烈疼痛，严重时可能致命。",
+    "colour": "半透明的白色；口腕粉红到偏红",
+    "note": "也叫沙海蜇、越前水母。"
+   }
+  },
+  "draw": {
+   "view": 8,
+   "beat": 4.4,
+   "lobes": 16,
+   "lap": 0.07,
+   "bell": {
+    "colour": "#e9dfd8",
+    "light": 1.55
+   },
+   "collar": {
+    "thick": 1,
+    "frill": 22,
+    "count": 16,
+    "at": 0.42,
+    "length": 0.75,
+    "width": 0.11,
+    "colour": "#ff9f9f",
+    "light": 0.02
+   },
+   "arms": {
+    "thick": 1,
+    "count": 8,
+    "at": 0.2,
+    "length": 2,
+    "width": 0.26,
+    "flare": 0.4,
+    "colour": "#f58a90",
+    "light": 0.13,
+    "threads": {
+     "each": 8,
+     "length": 1.8,
+     "colour": "#ffc2bd",
+     "light": 0.75,
+     "width": 0.8
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nemopilema_nomurai",
+   "https://en.wikipedia.org/wiki/Rhizostomeae",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290453"
+  ]
+ },
+ {
   "id": "pelagia",
   "latin": "Pelagia noctiluca",
   "en": "Mauve stinger",
@@ -606,6 +1257,105 @@ window.SPECIES = [
   ]
  },
  {
+  "id": "phacellophora",
+  "latin": "Phacellophora camtschatica",
+  "en": "Egg-yolk jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 600
+   },
+   "ratio": {
+    "value": 0.33,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 320,
+    "guess": true,
+    "say": {
+     "en": "16 bunches of tentacles, 88 tentacles drawn",
+     "zh": "16 束触手，画了 88 根"
+    }
+   },
+   "colour": {
+    "value": "yellow middle, clear to whitish bell"
+   }
+  },
+  "aphia": 135309,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Semaeostomeae",
+   "Phacellophoridae",
+   "Phacellophora",
+   "Phacellophora camtschatica"
+  ],
+  "words": {
+   "en": {
+    "name": "Egg-yolk jellyfish",
+    "tagline": "A pale, see-through saucer that can be close to 60 cm wide, with a yellow middle like a broken egg yolk. Under it hang 16 bunches of tentacles, each up to 6 m long.",
+    "live": "In cool water in most oceans, most often in the North Pacific. It drifts with the current, hardly moving or beating slowly.\n\nYoung crabs ride on its bell and pick off the parasites there.",
+    "eat": "Mostly other jellyfish and soft drifting animals, caught in its long tentacles. The frilly folds around the mouth then bring them in.",
+    "toxic": "Only a little. Its sting is mild, which is why small animals can live on it.",
+    "colour": "yellow middle, clear to whitish bell"
+   },
+   "zh": {
+    "name": "煎蛋水母",
+    "tagline": "浅色透明的大碟子，宽度可以接近 60 厘米，中间一团黄色，像打散的蛋黄。下面垂着 16 束触手，每根最长 6 米。",
+    "live": "大多数海洋的凉水里都有，北太平洋最常见。它随海流漂着，几乎不动，或者慢慢地跳动。\n\n小螃蟹搭乘在它的伞上，吃掉那里的寄生虫。",
+    "eat": "主要吃别的水母和软软的浮游动物，用长长的触手抓住，再由嘴边带褶边的口腕送进去。",
+    "toxic": "只有一点。它的蜇刺很轻，所以小动物能住在它身上。",
+    "colour": "中间黄色，伞透明到偏白"
+   }
+  },
+  "draw": {
+   "view": 30,
+   "beat": 4.2,
+   "lobes": 16,
+   "lap": 0.13,
+   "bell": {
+    "colour": "#e8ecdf",
+    "light": 1.35
+   },
+   "canals": {
+    "count": 32,
+    "from": 0.3,
+    "to": 0.93,
+    "colour": "#f0ead0",
+    "light": 0.35
+   },
+   "gonads": {
+    "count": 34,
+    "at": 0.22,
+    "length": 0.26,
+    "width": 8,
+    "colour": "#ffc21f",
+    "light": 0.42
+   },
+   "tentacles": {
+    "clusters": 16,
+    "at": 0.72,
+    "length": 2.4,
+    "colour": "#f3efdc",
+    "light": 0.65,
+    "width": 0.9,
+    "uneven": 0.5
+   },
+   "arms": {
+    "count": 4,
+    "length": 1,
+    "width": 0.26,
+    "colour": "#ffe9a8",
+    "light": 0.085
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phacellophora_camtschatica",
+   "https://inverts.wallawalla.edu/Cnidaria/Class-Scyphozoa/Order-Semaeostomeae/Family-Ulmaridae/Phacellophora_camtschatica.html",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135309"
+  ]
+ },
+ {
   "id": "polyorchis",
   "latin": "Polyorchis penicillatus",
   "en": "Red-eyed bell jelly",
@@ -696,6 +1446,204 @@ window.SPECIES = [
   ]
  },
  {
+  "id": "rhizostoma",
+  "latin": "Rhizostoma pulmo",
+  "en": "Barrel jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 400
+   },
+   "ratio": {
+    "value": 0.5
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 8
+   },
+   "colour": {
+    "value": "frosted pale grey, with a violet-blue edge"
+   }
+  },
+  "aphia": 135299,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Rhizostomeae",
+   "Rhizostomatidae",
+   "Rhizostoma",
+   "Rhizostoma pulmo"
+  ],
+  "words": {
+   "en": {
+    "name": "Barrel jellyfish",
+    "tagline": "A big, thick, frosted dome, typically up to about 40 cm across and up to 25 kg in weight. A thin blue, violet or brown line runs along its edge. Eight heavy arms hang below, each ending in a clear club.",
+    "live": "In the northeast Atlantic, the Mediterranean, the Black Sea and the Sea of Azov, and off South Africa. It is usually seen near the surface, in crowds in late summer and early autumn.\n\nLeatherback turtles love to eat it.",
+    "eat": "In one lagoon in France, scientists looked inside 127 of them: small ones had mostly eaten copepods, and big ones mostly ciliates and fish eggs. The food goes in through many tiny mouths on the arms.",
+    "toxic": "A little. It can cause mild burning, a rash or sores, but it is not a serious danger to people.",
+    "colour": "frosted pale grey, with a violet-blue edge"
+   },
+   "zh": {
+    "name": "肺状根口水母",
+    "tagline": "又大又厚、像磨砂玻璃一样的圆顶，一般最宽约 40 厘米，最重 25 公斤。边缘有一条细细的蓝色、紫色或褐色的线。下面垂着八条粗粗的口腕，每条末端是一个透明的棒头。",
+    "live": "东北大西洋、地中海、黑海、亚速海，南非沿海也有。通常在水面附近看到，夏末秋初会成群出现。\n\n棱皮龟很爱吃它。",
+    "eat": "科学家在法国的一个潟湖里检查了 127 只：小的主要吃桡足类，大的主要吃纤毛虫和鱼卵。食物从口腕上许多小小的嘴进去。",
+    "toxic": "有一点。可能引起轻微的灼痛、皮炎或溃疡，但对人没有严重危险。",
+    "colour": "磨砂的浅灰色，边缘蓝紫色"
+   }
+  },
+  "draw": {
+   "view": 1,
+   "beat": 3.4,
+   "lobes": 12,
+   "lap": 0.06,
+   "bell": {
+    "colour": "#c3d0dc",
+    "light": 1.7
+   },
+   "rim": {
+    "colour": "#6f62ff",
+    "light": 0.3,
+    "from": 0.95
+   },
+   "collar": {
+    "thick": 1,
+    "frill": 22,
+    "count": 16,
+    "at": 0.34,
+    "length": 0.62,
+    "width": 0.1,
+    "colour": "#dfe6ec",
+    "light": 0.022
+   },
+   "arms": {
+    "thick": 1,
+    "count": 8,
+    "at": 0.24,
+    "flare": 0.3,
+    "length": 2.2,
+    "width": 0.23,
+    "colour": "#cfdbe8",
+    "light": 0.13,
+    "club": {
+     "colour": "#9fb4ff",
+     "light": 0.13,
+     "width": 0.42
+    }
+   },
+   "gonads": {
+    "count": 4,
+    "at": 0.42,
+    "length": 0.16,
+    "width": 5,
+    "colour": "#ffffff",
+    "light": 0.35
+   }
+  },
+  "sources": [
+   "https://ns-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=131598",
+   "https://en.wikipedia.org/wiki/Rhizostoma_pulmo",
+   "https://archimer.ifremer.fr/doc/00775/88704/",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135299"
+  ]
+ },
+ {
+  "id": "rhopilema",
+  "latin": "Rhopilema esculentum",
+  "en": "Flame jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 700
+   },
+   "ratio": {
+    "value": 0.6,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 8
+   },
+   "colour": {
+    "value": "flushed with red"
+   }
+  },
+  "aphia": 287187,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Rhizostomeae",
+   "Rhizostomatidae",
+   "Rhopilema",
+   "Rhopilema esculentum"
+  ],
+  "words": {
+   "en": {
+    "name": "Flame jellyfish",
+    "tagline": "The best-known edible jellyfish. A thick, smooth, firm dome, usually flushed with red, that can grow to about 70 cm. It has no tentacles; eight branched arms, joined at the top, hang below it.",
+    "live": "In western Japan, the Bohai Sea, the Yellow Sea and the East China Sea. It drifts with the tide, and stays near the surface in calm weather.\n\nIn China young ones are raised in ponds and let go in the sea, where they grow until the fishing season in August.",
+    "eat": "The arms carry many small mouths instead of one big one. In breeding centres the young are fed brine shrimp larvae and other tiny drifting animals. We found no source for what wild adults eat.",
+    "toxic": "Yes. Fishers and swimmers who touch it can get red, swollen, very painful skin, and bad cases can be dangerous. It is safe to eat only after it has been treated.",
+    "colour": "flushed with red"
+   },
+   "zh": {
+    "name": "海蜇",
+    "tagline": "最有名的食用水母。圆顶又厚又滑又结实，通常泛着红色，最大能长到约 70 厘米。它没有触手，下面是八条分叉的口腕，上端连在一起。",
+    "live": "日本西部、渤海、黄海和东海。它随潮水漂流，天气平静时待在水面附近。\n\n在中国，人们在池塘里养大小海蜇，再放回海里，让它们长到八月的捕捞季。",
+    "eat": "它没有一张大嘴，口腕上有许多小小的嘴。在育苗场里，人们用卤虫幼体和别的微小浮游动物喂小海蜇。野外的成体吃什么，我们还没有找到资料。",
+    "toxic": "有。捕捞或游泳时碰到它，皮肤会红肿、非常疼，严重时有危险。要经过处理才能安全食用。",
+    "colour": "泛红色"
+   }
+  },
+  "draw": {
+   "view": 2,
+   "beat": 3.2,
+   "lobes": 16,
+   "lap": 0.05,
+   "bell": {
+    "colour": "#e8523f",
+    "light": 1.9
+   },
+   "collar": {
+    "thick": 1,
+    "frill": 22,
+    "count": 16,
+    "at": 0.32,
+    "length": 0.7,
+    "width": 0.1,
+    "colour": "#ff9a7a",
+    "light": 0.02
+   },
+   "arms": {
+    "thick": 1,
+    "count": 8,
+    "at": 0.25,
+    "flare": 0.3,
+    "length": 2.25,
+    "width": 0.23,
+    "colour": "#ff8a6c",
+    "light": 0.13,
+    "threads": {
+     "each": 6,
+     "length": 1,
+     "colour": "#ffb79c",
+     "light": 0.9,
+     "width": 0.9
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rhopilema_esculentum",
+   "https://www.intechopen.com/chapters/60154",
+   "https://zh.wikipedia.org/wiki/海蜇",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287187"
+  ]
+ },
+ {
   "id": "sarsia",
   "latin": "Sarsia tubulosa",
   "en": "Clapper hydromedusa",
@@ -778,6 +1726,193 @@ window.SPECIES = [
    "https://inverts.wallawalla.edu/Cnidaria/Class-Hydrozoa/Hydromedusae/Sarsia_tubulosa.html",
    "https://ns-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=131685",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117491"
+  ]
+ },
+ {
+  "id": "stomolophus",
+  "latin": "Stomolophus meleagris",
+  "en": "Cannonball jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 180
+   },
+   "ratio": {
+    "value": 0.71
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 16
+   },
+   "colour": {
+    "value": "milky, with a brown rim"
+   }
+  },
+  "aphia": 291140,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Rhizostomeae",
+   "Stomolophidae",
+   "Stomolophus",
+   "Stomolophus meleagris"
+  ],
+  "words": {
+   "en": {
+    "name": "Cannonball jellyfish",
+    "tagline": "Round and firm as a cannonball, about 18 cm wide and 12.7 cm tall. Often it has a brown band around the rim. Its 16 short, forked arms are joined into one stubby bunch.",
+    "live": "Very common along the southeastern coast of the United States and in the Gulf of Mexico, mostly in summer and autumn; it has been reported much more widely.\n\nYoung spider crabs often ride inside its bell and share its food.",
+    "eat": "Tiny drifting animals: the larvae of shellfish, fish eggs and young fish. When the bell squeezes, water is sucked through the folds of the arms and the food stays behind.",
+    "toxic": "Rarely a problem. It seldom stings people, but it can make skin itch and hurt the eyes, and its poison can upset the heart, though this is not usual.",
+    "colour": "milky, with a brown rim"
+   },
+   "zh": {
+    "name": "口冠水母",
+    "tagline": "又圆又结实，像一颗炮弹，宽约 18 厘米，高 12.7 厘米。边缘常有一圈褐色。16 条短短的、分叉的口腕连成粗粗短短的一束。",
+    "live": "在美国东南沿海和墨西哥湾非常多，主要在夏天和秋天；很多别的海域也有记录。\n\n小蜘蛛蟹常常住在它的伞里，分吃它的食物。",
+    "eat": "微小的浮游动物：贝类的幼体、鱼卵和小鱼。伞一收缩，水就被吸过口腕的褶皱，食物留在里面。",
+    "toxic": "很少有问题。它很少蜇人，但可能让皮肤发痒、刺痛眼睛；它的毒素可能影响心脏，不过并不常见。",
+    "colour": "乳白色，边缘褐色"
+   }
+  },
+  "draw": {
+   "view": 0,
+   "beat": 2.3,
+   "lobes": 16,
+   "lap": 0.03,
+   "bell": {
+    "colour": "#dfe2cf",
+    "light": 1.9
+   },
+   "rim": {
+    "colour": "#a2511f",
+    "light": 0.4,
+    "from": 0.91
+   },
+   "arms": {
+    "thick": 1,
+    "count": 16,
+    "at": 0.3,
+    "length": 2.15,
+    "width": 0.17,
+    "frill": 60,
+    "colour": "#fff3d6",
+    "light": 0.13
+   }
+  },
+  "sources": [
+   "https://animaldiversity.org/accounts/Stomolophus_meleagris/",
+   "https://en.wikipedia.org/wiki/Stomolophus_meleagris",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=291140"
+  ]
+ },
+ {
+  "id": "tripedalia",
+  "latin": "Tripedalia cystophora",
+  "en": "Mangrove box jellyfish",
+  "group": "Cubozoa",
+  "facts": {
+   "width_mm": {
+    "value": 10
+   },
+   "ratio": {
+    "value": 0.9
+   },
+   "tentacles": {
+    "value": 12
+   },
+   "colour": {
+    "value": "see-through yellowish brown"
+   }
+  },
+  "aphia": 291241,
+  "kin": [
+   "Cnidaria",
+   "Cubozoa",
+   "Carybdeida",
+   "Tripedaliidae",
+   "Tripedalia",
+   "Tripedalia cystophora"
+  ],
+  "words": {
+   "en": {
+    "name": "Mangrove box jellyfish",
+    "tagline": "A box jellyfish about 1 cm wide, yellowish brown and see-through. Each of its four corners carries three tentacles, each on its own little stalk. On every side sits a group of six eyes.",
+    "live": "Among mangrove roots in the Caribbean, and in the Indo-Pacific. By day it stays within 20 cm of the surface, in the patches where sunlight falls through the leaves. At night it moves away and sinks.\n\nIt sees roots coming and swerves around them.",
+    "eat": "Mostly one kind of copepod, which gathers in the same shafts of sunlight. It spreads its tentacles and sinks slowly through the swarm.",
+    "toxic": "Our sources do not mention anyone being hurt, and none says it is harmless. Its bell and tentacles carry stinging cells, so just look.",
+    "colour": "see-through yellowish brown"
+   },
+   "zh": {
+    "name": "红树林箱水母",
+    "tagline": "一种宽约 1 厘米的箱水母，黄褐色，半透明。四个角各有三根触手，每根都长在自己的小柄上。每一面都有一组六只眼睛。",
+    "live": "加勒比海的红树林根之间，印度洋—太平洋也有。白天它待在离水面 20 厘米以内、阳光透过树叶照下来的地方，晚上离开那里沉下去。\n\n它看得见前面的树根，会转弯绕开。",
+    "eat": "主要吃一种桡足类，它们也聚在同样的光柱里。它张开触手，在虫群中慢慢下沉。",
+    "toxic": "我们用的资料没有提到有人被它蜇伤，也没有说它完全无害。它的伞和触手上都有刺细胞，看看就好。",
+    "colour": "半透明的黄褐色",
+    "note": "这个中文名是我们按它的类别和住处起的，资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 16,
+   "beat": 2,
+   "box": 0.9,
+   "lobes": 4,
+   "lap": 0.02,
+   "bell": {
+    "colour": "#d9a441",
+    "light": 1.8
+   },
+   "warts": {
+    "count": 70,
+    "colour": "#ffe2a0",
+    "light": 0.7
+   },
+   "eyes": {
+    "count": 4,
+    "at": 0.74,
+    "colour": "#ffffff",
+    "light": 2.2,
+    "size": 3
+   },
+   "gonads": {
+    "count": 4,
+    "at": 0.55,
+    "length": 0.35,
+    "width": 4,
+    "colour": "#ffcf7a",
+    "light": 0.4
+   },
+   "tentacles": {
+    "corners": 4,
+    "length": 1.7,
+    "colour": "#ffd58a",
+    "light": 1.1,
+    "width": 1,
+    "flare": 0.2,
+    "uneven": 0.3,
+    "beads": 0.16,
+    "stalk": {
+     "single": 1,
+     "length": 0.3,
+     "width": 3,
+     "colour": "#e8b65c",
+     "light": 0.8,
+     "flare": 0.8
+    }
+   },
+   "mouth": {
+    "length": 0.5,
+    "radius": 0.14,
+    "colour": "#ffe0a0",
+    "light": 0.14
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tripedalia_cystophora",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=291241"
   ]
  },
  {

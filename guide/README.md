@@ -16,7 +16,7 @@ An address keeps the choice, so you can share it: `?jelly=nettle&lang=en&palette
 
 ## Encyclopedia
 
-[Ten more kinds](https://irunthesh0w.github.io/ascii-jellyfish/guide/encyclopedia/), on black water in their natural colours. They are drawn by one shared soft body from published descriptions, not copied from film; every page lists its sources. The exact shades and the speed of the beat are our choice.
+[Twenty-two more kinds](https://irunthesh0w.github.io/ascii-jellyfish/guide/encyclopedia/), on black water in their natural colours. They are drawn by one shared soft body from published descriptions, not copied from film; every page lists its sources. The exact shades and the speed of the beat are our choice.
 
 ## Run it on your computer
 
@@ -38,7 +38,7 @@ guide/
 │   ├── species.js       # What each part of a jellyfish's file means
 │   ├── species/         # One file for each jellyfish: its words, colours and places on the page
 │   └── sea.min.js       # The engine that draws the page, minified
-├── encyclopedia/        # Ten more kinds: a page, their facts and words, and the engine
+├── encyclopedia/        # Twenty-two more kinds: a page, their facts and words, and the engine
 └── assets/              # The jellyfish, rendered in Blender
 ```
 
