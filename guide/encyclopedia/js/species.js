@@ -244,7 +244,7 @@ window.SPECIES = [
   "words": {
    "en": {
     "name": "Atolla jellyfish",
-    "tagline": "A flat, deep red disc up to 150 mm across, with a deep groove like a moat around its middle. It has about 22 short tentacles, and one that is much longer than all the rest.",
+    "tagline": "A flat, deep red disc up to 150 mm across, with a deep groove like a moat around its middle. It has about 22 tentacles, and one of them is much longer than all the rest.",
     "live": "In the deep sea all over the world, most often 1,000 to 4,000 m down, where no sunlight reaches.\n\nWhen something attacks it, rings of blue light run around its body. This may call a bigger hunter to chase the attacker away, so it is nicknamed the alarm jellyfish.",
     "eat": "Crustaceans and whatever drifts by. It may leave its one long tentacle out like a fishing line to catch them.",
     "toxic": "Our sources do not mention anyone being hurt, and none says it is harmless. It lives far below where people swim.",
@@ -252,7 +252,7 @@ window.SPECIES = [
    },
    "zh": {
     "name": "礁环冠水母",
-    "tagline": "扁扁的深红色圆盘，最宽 150 毫米，中间一圈深沟，像护城河。它有大约 22 根短触手，其中一根比别的长得多。",
+    "tagline": "扁扁的深红色圆盘，最宽 150 毫米，中间一圈深沟，像护城河。它有大约 22 根触手，其中一根比别的长得多。",
     "live": "全世界的深海，大多在 1,000 到 4,000 米深、阳光照不到的地方。\n\n受到攻击时，一圈圈蓝光在它身上跑动。这可能会引来更大的猎手赶走攻击者，所以它有个外号叫“警报水母”。",
     "eat": "甲壳动物和漂过身边的东西。它可能把那根长触手放在外面，像钓鱼线一样等猎物。",
     "toxic": "我们用的资料没有提到有人被它蜇伤，也没有说它完全无害。它住的地方比人游泳的地方深得多。",
@@ -615,7 +615,7 @@ window.SPECIES = [
    "zh": {
     "name": "地中海煎蛋水母",
     "tagline": "看起来就像一个煎蛋：中间是光滑的橙黄色圆顶，四周是颜色更浅的扁盘，宽约 35 厘米。下面短短的、带褶边的口腕，末端是紫色或蓝色的小圆扣。",
-    "live": "地中海、爱琴海和亚得里亚海，常常就在水面下。成体主要出现在 七月到十一月。\n\n它的身体里住着很小的藻类，藻类用阳光制造养分，分给水母。",
+    "live": "地中海、爱琴海和亚得里亚海，常常就在水面下。成体主要出现在七月到十一月。\n\n它的身体里住着很小的藻类，藻类用阳光制造养分，分给水母。",
     "eat": "水里漂着的微小植物和动物，用口腕吃进去。身体里的藻类也会给它补充养分。",
     "toxic": "几乎没有。它的蜇刺对人作用很小，甚至没有作用，但皮肤敏感的人可能会发痒。",
     "colour": "橙黄色圆顶，浅色扁盘，紫色和蓝色的小圆扣",
