@@ -41,9 +41,102 @@ window.NAMES_ZH = {
  "Stomolophus": "口冠水母属",
  "Chironex": "箱形水母属",
  "Chrysaora": "金水母属",
- "Atolla": "环冠水母属"
+ "Atolla": "环冠水母属",
+ "Narcomedusae": "筐水母目",
+ "Mastigiidae": "硝水母科",
+ "Mastigias": "硝水母属",
+ "Olindias": "花笠水母属"
 };
 window.SPECIES = [
+ {
+  "id": "achlyos",
+  "latin": "Chrysaora achlyos",
+  "en": "Black sea nettle",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 1000
+   },
+   "ratio": {
+    "value": 0.45,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 24
+   },
+   "colour": {
+    "value": "dark purple to black; pink arms"
+   }
+  },
+  "aphia": 287202,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Semaeostomeae",
+   "Pelagiidae",
+   "Chrysaora",
+   "Chrysaora achlyos"
+  ],
+  "words": {
+   "en": {
+    "name": "Black sea nettle",
+    "tagline": "A dark purple, almost black giant that can be more than 1 m wide. It has 24 long, whitish-pink tentacles in groups of three, and four frilly pink arms, twisted together, that can reach 6 to 7 m.",
+    "live": "In the Pacific off California and Mexico. It turns up in big swarms in some years, such as 1989 and 1999, and in most years nobody knows where it is.\n\nIt was only named in 1997. Young crabs and small fish travel with it.",
+    "eat": "Tiny drifting animals and other jellyfish. The tentacles sting the prey and bend towards the arms, which carry it to the mouth.",
+    "toxic": "Yes. The sting hurts, and the pain can last for forty minutes, but our source says it does not kill.",
+    "colour": "dark purple to black; pink arms"
+   },
+   "zh": {
+    "name": "黑金水母",
+    "tagline": "深紫色、接近黑色的巨水母，宽度可以超过 1 米。它有 24 根长长的、粉白色的触手，三根一组；四条带褶边的粉色口腕拧在一起，能伸到 6 到 7 米长。",
+    "live": "加利福尼亚和墨西哥外的太平洋。有些年份它会成大群出现，比如 1989 年和 1999 年，大多数年份没人知道它在哪里。\n\n它 1997 年才有正式的名字。小螃蟹和小鱼会跟着它一起走。",
+    "eat": "微小的浮游动物和别的水母。触手先蜇住猎物，再弯向口腕，由口腕送到嘴里。",
+    "toxic": "有。被蜇会疼，可能持续四十分钟，但资料说不会致命。",
+    "colour": "深紫到黑色；口腕粉色",
+    "note": "“黑”来自英文名 black sea nettle，“金水母”是它的属名；资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 14,
+   "beat": 3.9,
+   "lobes": 16,
+   "lap": 0.05,
+   "bell": {
+    "colour": "#8a35c9",
+    "light": 2.2
+   },
+   "crown": {
+    "to": 0.82,
+    "colour": "#5a22a0",
+    "light": 0.24
+   },
+   "rim": {
+    "colour": "#c79a6a",
+    "light": 0.02,
+    "from": 0.9
+   },
+   "tentacles": {
+    "slots": 32,
+    "length": 2.5,
+    "colour": "#ffd3dc",
+    "light": 0.95,
+    "width": 1.2,
+    "uneven": 0.25
+   },
+   "arms": {
+    "count": 4,
+    "length": 3,
+    "width": 0.3,
+    "colour": "#ff8aa6",
+    "light": 0.34
+   }
+  },
+  "sources": [
+   "https://www.aquariumofpacific.org/onlinelearningcenter/species/black_sea_nettle",
+   "https://en.wikipedia.org/wiki/Chrysaora_achlyos",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287202"
+  ]
+ },
  {
   "id": "aequorea",
   "latin": "Aequorea victoria",
@@ -213,6 +306,111 @@ window.SPECIES = [
   ]
  },
  {
+  "id": "alatina",
+  "latin": "Alatina alata",
+  "en": "Winged box jellyfish",
+  "group": "Cubozoa",
+  "facts": {
+   "width_mm": {
+    "value": 40
+   },
+   "ratio": {
+    "value": 1.75
+   },
+   "tentacles": {
+    "value": 4
+   },
+   "colour": {
+    "value": "clear as glass, with pink tentacles"
+   }
+  },
+  "aphia": 289378,
+  "kin": [
+   "Cnidaria",
+   "Cubozoa",
+   "Carybdeida",
+   "Alatinidae",
+   "Alatina",
+   "Alatina alata"
+  ],
+  "words": {
+   "en": {
+    "name": "Winged box jellyfish",
+    "tagline": "A tall, glassy box with a rounded tip. The one in our source was 40 mm wide and 70 mm high, but the bell can grow to 230 mm high. Each of its four corners has a stalk like a wing with one pink tentacle.",
+    "live": "In warm parts of the Atlantic, the Pacific and possibly the Indian Ocean. Mostly seen in shallow water near the shore, but it also lives far out and deeper down.\n\nScientists collected the ones we drew from in Bonaire, eight and nine days after a full moon.",
+    "eat": "Small shrimps and krill have been found in its stomach. We found no full list of what it eats.",
+    "toxic": "Yes. The sting can be very painful. The pain and rash usually go away by themselves within 20 minutes to a day. No confirmed deaths are known.",
+    "colour": "clear as glass, with pink tentacles"
+   },
+   "zh": {
+    "name": "翼箱水母",
+    "tagline": "高高的、像玻璃一样透明的盒子，顶端圆圆的。资料里的那一只宽 40 毫米、高 70 毫米，但伞最高能长到 230 毫米。四个角各有一个像翅膀的柄，柄上长着一根粉色触手。",
+    "live": "大西洋、太平洋的温暖海域，印度洋可能也有。大多在岸边的浅水里看到，但远海和更深的地方也有。\n\n我们参考的那几只，是科学家在博奈尔岛、满月后第八天和第九天采到的。",
+    "eat": "人们在它的胃里发现过小虾和磷虾。它到底吃哪些东西，我们没有找到完整的资料。",
+    "toxic": "有。被蜇可能非常疼。疼痛和疹子通常在 20 分钟到一天内自己消失。目前没有确认的死亡记录。",
+    "colour": "像玻璃一样透明，触手粉色",
+    "note": "“翼”来自拉丁名 alata（有翅膀的）；这个中文名是我们起的，资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 9,
+   "beat": 2,
+   "box": 0.55,
+   "lobes": 4,
+   "lap": 0.02,
+   "point": 0.75,
+   "bell": {
+    "colour": "#cfe6ee",
+    "light": 1.9
+   },
+   "eyes": {
+    "count": 4,
+    "at": 0.78,
+    "colour": "#ffffff",
+    "light": 1.6,
+    "size": 2.2
+   },
+   "gonads": {
+    "count": 8,
+    "sets": 4,
+    "at": 0.42,
+    "length": 0.95,
+    "width": 3,
+    "colour": "#eef6f8",
+    "light": 0.32
+   },
+   "tentacles": {
+    "corners": 4,
+    "length": 2.5,
+    "colour": "#ff9fc0",
+    "light": 1.7,
+    "width": 2,
+    "flare": 0.3,
+    "uneven": 0.12,
+    "beads": 0.07,
+    "stalk": {
+     "length": 0.62,
+     "width": 6.5,
+     "colour": "#d8edf5",
+     "light": 0.8,
+     "flare": 0.9
+    }
+   },
+   "mouth": {
+    "length": 0.45,
+    "radius": 0.13,
+    "colour": "#ffffff",
+    "light": 0.1
+   }
+  },
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4900819",
+   "https://en.wikipedia.org/wiki/Alatina_alata",
+   "https://sat-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=25658",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289378"
+  ]
+ },
+ {
   "id": "atolla",
   "latin": "Atolla wyvillei",
   "en": "Atolla jellyfish",
@@ -297,6 +495,108 @@ window.SPECIES = [
    "https://sat-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=25663",
    "https://en.wikipedia.org/wiki/Atolla_wyvillei",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135282"
+  ]
+ },
+ {
+  "id": "bougainvillia",
+  "latin": "Bougainvillia superciliaris",
+  "en": "Four-tuft jellyfish",
+  "group": "Hydrozoa",
+  "facts": {
+   "width_mm": {
+    "value": 7
+   },
+   "ratio": {
+    "value": 0.95
+   },
+   "tentacles": {
+    "value": 60,
+    "say": {
+     "en": "4 bunches of tentacles, 60 drawn",
+     "zh": "4 束触手，画了 60 根"
+    }
+   },
+   "colour": {
+    "value": "clear bell, reddish-brown stomach"
+   }
+  },
+  "aphia": 117333,
+  "kin": [
+   "Cnidaria",
+   "Hydrozoa",
+   "Anthoathecata",
+   "Bougainvilliidae",
+   "Bougainvillia",
+   "Bougainvillia superciliaris"
+  ],
+  "words": {
+   "en": {
+    "name": "Four-tuft jellyfish",
+    "tagline": "A clear little ball, 6 to 8 mm high. Its tentacles grow in just four bunches, usually 11 to 15 in each, and every tentacle has a tiny black eye at its base. The stomach inside is reddish brown.",
+    "live": "In cold northern seas: the Arctic, the North Atlantic and the North Pacific. On sunny, quiet days many float right at the surface; when it is cloudy or windy they are hard to find.\n\nMost of the time it just hangs there with its tentacles spread in a wide cone.",
+    "eat": "Tiny crustaceans, such as copepods and the young of barnacles. When one touches the outer tentacles, it bends the edge of its bell and passes it to a second ring of tentacles at the mouth.",
+    "toxic": "Our sources do not mention anyone being hurt, and none says it is harmless. Its tentacles do carry stinging cells.",
+    "colour": "clear bell, reddish-brown stomach"
+   },
+   "zh": {
+    "name": "四束水母",
+    "tagline": "透明的小圆球，高 6 到 8 毫米。触手只长成四束，每束通常 11 到 15 根，每根触手的根部都有一只小小的黑眼睛。里面的胃是红褐色的。",
+    "live": "寒冷的北方海里：北极、北大西洋和北太平洋。晴朗平静的日子，很多就浮在水面上；阴天或刮风时就很难看到。\n\n大多数时候它只是停在水里，触手张开成宽宽的圆锥。",
+    "eat": "微小的甲壳动物，比如桡足类和藤壶的幼体。猎物碰到外圈触手时，它弯起伞边，把猎物交给嘴边的另一圈触手。",
+    "toxic": "我们用的资料没有提到有人被它蜇伤，也没有说它完全无害。它的触手上确实有刺细胞。",
+    "colour": "透明的伞，红褐色的胃",
+    "note": "这个中文名是我们按它的四束触手起的，资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 20,
+   "beat": 2,
+   "lobes": 4,
+   "lap": 0.03,
+   "bell": {
+    "colour": "#d6e6ea",
+    "light": 2.1
+   },
+   "canals": {
+    "count": 4,
+    "from": 0.1,
+    "to": 0.97,
+    "colour": "#e8c9a8",
+    "light": 0.45,
+    "width": 1.3
+   },
+   "tentacles": {
+    "clusters": 4,
+    "turn": 0.42,
+    "at": 0.94,
+    "length": 1.7,
+    "colour": "#f0d0ac",
+    "light": 0.8,
+    "width": 1,
+    "flare": 1.3,
+    "uneven": 0.45,
+    "bulb": "#d0602e",
+    "bulbSize": 2.6
+   },
+   "gonads": {
+    "count": 4,
+    "at": 0.14,
+    "length": 0.55,
+    "width": 11,
+    "colour": "#c0552e",
+    "light": 0.5
+   },
+   "mouth": {
+    "length": 0.95,
+    "radius": 0.2,
+    "colour": "#a8482a",
+    "light": 0.24
+   }
+  },
+  "sources": [
+   "https://ns-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=131718",
+   "https://en.wikipedia.org/wiki/Bougainvillia_superciliaris",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117333"
   ]
  },
  {
@@ -473,6 +773,118 @@ window.SPECIES = [
    "https://australian.museum/learn/animals/jellyfish/jelly-blubber/",
    "https://en.wikipedia.org/wiki/Catostylus_mosaicus",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220491"
+  ]
+ },
+ {
+  "id": "cephea",
+  "latin": "Cephea cephea",
+  "en": "Crown jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 500
+   },
+   "ratio": {
+    "value": 0.32,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 8
+   },
+   "colour": {
+    "value": "blue to lilac, with brown arms"
+   }
+  },
+  "aphia": 213582,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Rhizostomeae",
+   "Cepheidae",
+   "Cephea",
+   "Cephea cephea"
+  ],
+  "words": {
+   "en": {
+    "name": "Crown jellyfish",
+    "tagline": "A blue to purple disc up to about 50 cm wide. In its middle rises a dome with 10 to 50 big warts, like the points of a crown, with a moat around it. Below are bushy brown arms and long clear threads.",
+    "live": "In warm seas: the Indo-West Pacific, the eastern Atlantic and the Red Sea. By day it tends to stay deeper, and it comes up to the surface at night.\n\nYoung fish sometimes swim along with it for shelter. Sea turtles eat it.",
+    "eat": "Algae, shrimp, plankton, and the eggs and larvae of animals without a backbone.",
+    "toxic": "Not to people, says our source, although its venom is strong enough to kill its prey. In China and Japan it is eaten as a delicacy.",
+    "colour": "blue to lilac, with brown arms"
+   },
+   "zh": {
+    "name": "冠状水母",
+    "tagline": "蓝色到紫色的圆盘，最宽约 50 厘米。中间隆起一个圆顶，上面有 10 到 50 个大疣突，像王冠的尖角，外面围着一圈沟。下面是茂密的褐色口腕和长长的透明细丝。",
+    "live": "温暖的海里：印度洋—西太平洋、东大西洋和红海。白天多半待在深一点的地方，晚上升到水面。\n\n小鱼有时跟着它一起游，借它躲藏。海龟会吃它。",
+    "eat": "藻类、虾、浮游生物，还有无脊椎动物的卵和幼体。",
+    "toxic": "资料说它对人无害，虽然它的毒液足以杀死猎物。在中国和日本，它是一道美食。",
+    "colour": "蓝色到淡紫色，口腕褐色",
+    "note": "这个中文名是我们按英文名 crown jellyfish（王冠水母）起的，资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 14,
+   "beat": 3.1,
+   "lobes": 32,
+   "lap": 0.08,
+   "groove": 0.56,
+   "bell": {
+    "colour": "#6f86ff",
+    "light": 1.9
+   },
+   "crown": {
+    "to": 0.46,
+    "rise": 0.24,
+    "colour": "#8f5cff",
+    "light": 0.14
+   },
+   "tufts": {
+    "count": 15,
+    "from": 0,
+    "to": 0.44,
+    "length": 0.4,
+    "flare": 0.7,
+    "up": 1,
+    "colour": "#e2c4ff",
+    "light": 1.25,
+    "width": 5.5
+   },
+   "arms": {
+    "thick": 1,
+    "count": 8,
+    "at": 0.22,
+    "flare": 0.45,
+    "length": 1.7,
+    "width": 0.23,
+    "frill": 40,
+    "colour": "#d08a55",
+    "light": 0.1,
+    "buttons": {
+     "each": 3,
+     "from": 0.55,
+     "colour": "#ffffff",
+     "other": "#ffe9cf",
+     "light": 1.2,
+     "size": 1.8
+    },
+    "threads": {
+     "each": 3,
+     "length": 2,
+     "colour": "#dfe6ff",
+     "light": 0.7,
+     "width": 0.8
+    }
+   }
+  },
+  "sources": [
+   "https://sat-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=25688",
+   "https://en.wikipedia.org/wiki/Rhizostomeae",
+   "https://en.wikipedia.org/wiki/Cephea_cephea",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=213582"
   ]
  },
  {
@@ -829,6 +1241,89 @@ window.SPECIES = [
   ]
  },
  {
+  "id": "deepstaria",
+  "latin": "Deepstaria enigmatica",
+  "en": "Deepstaria",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 600
+   },
+   "ratio": {
+    "value": 0.62,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 5
+   },
+   "colour": {
+    "value": "clear, with a pale net"
+   }
+  },
+  "aphia": 135307,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Semaeostomeae",
+   "Ulmaridae",
+   "Deepstaria",
+   "Deepstaria enigmatica"
+  ],
+  "words": {
+   "en": {
+    "name": "Deepstaria",
+    "tagline": "A huge, very thin, see-through bag, up to about 60 cm wide, with a fine net pattern all over it. The net carries food around its body. It has no tentacles.",
+    "live": "In deep water, 600 to 1,750 m down, mostly near Antarctica, but also seen near the United Kingdom and in the Gulf of Mexico. It is very rarely seen.\n\nIt is named after Deepstar 4000, the small submarine from which it was found. A red relative of the woodlouse may live inside it.",
+    "eat": "It has no tentacles to catch food. Instead it closes its bell around animals, like a bag, and digests them inside.",
+    "toxic": "Our sources do not mention anyone being hurt, and none says it is harmless. It lives far below where people swim.",
+    "colour": "clear, with a pale net"
+   },
+   "zh": {
+    "name": "深星水母",
+    "tagline": "又大又薄的透明袋子，最宽约 60 厘米，全身布满细细的网纹。这张网把养分送到全身。它没有触手。",
+    "live": "深水里，600 到 1,750 米，大多在南极附近，英国附近和墨西哥湾也见过。它非常罕见。\n\n它的名字来自发现它的小潜艇 Deepstar 4000。它的伞里可能住着一种红色的等足类动物，是鼠妇的亲戚。",
+    "eat": "它没有触手来抓食物，而是像袋子一样把伞合拢，把动物包在里面消化掉。",
+    "toxic": "我们用的资料没有提到有人被它蜇伤，也没有说它完全无害。它住的地方比人游泳的地方深得多。",
+    "colour": "透明，带浅色网纹",
+    "note": "“深星”来自潜艇名 Deepstar；这个中文名是我们起的，资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 4,
+   "beat": 5.2,
+   "lobes": 10,
+   "lap": 0.02,
+   "bell": {
+    "colour": "#9fbfe0",
+    "light": 1
+   },
+   "canals": {
+    "count": 14,
+    "from": 0.12,
+    "to": 0.97,
+    "colour": "#e6f2ff",
+    "light": 0.62,
+    "width": 1,
+    "net": 4
+   },
+   "arms": {
+    "count": 5,
+    "length": 1.7,
+    "width": 0.08,
+    "colour": "#ffdfae",
+    "light": 0.16
+   }
+  },
+  "sources": [
+   "https://sat-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=25682",
+   "https://en.wikipedia.org/wiki/Deepstaria_enigmatica",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135307"
+  ]
+ },
+ {
   "id": "gonionemus",
   "latin": "Gonionemus vertens",
   "en": "Clinging jellyfish",
@@ -1001,6 +1496,304 @@ window.SPECIES = [
   ]
  },
  {
+  "id": "linuche",
+  "latin": "Linuche unguiculata",
+  "en": "Thimble jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 16
+   },
+   "ratio": {
+    "value": 1.1
+   },
+   "tentacles": {
+    "value": 8
+   },
+   "colour": {
+    "value": "orange-brown"
+   }
+  },
+  "aphia": 221098,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Coronatae",
+   "Linuchidae",
+   "Linuche",
+   "Linuche unguiculata"
+  ],
+  "words": {
+   "en": {
+    "name": "Thimble jellyfish",
+    "tagline": "Just like a thimble: a flat top, straight sides with 16 grooves, and only about 16 mm wide. Its 8 tentacles are so short that you hardly see them. Tiny algae inside it make it orange-brown.",
+    "live": "In the warm western Atlantic, mostly around the West Indies and the Bahamas. It swims all the time and turns as it goes.\n\nIt gathers in huge swarms near the surface. Some have covered a million square metres.",
+    "eat": "Plankton. The beating bell pulls water past its tentacles, which stun tiny animals and pass them to the mouth.",
+    "toxic": "Yes, its babies are. Its larvae get caught in swimwear and hair and are the most common cause of \"seabather's eruption\", an itchy rash.",
+    "colour": "orange-brown"
+   },
+   "zh": {
+    "name": "顶针水母",
+    "tagline": "真的像一枚顶针：顶是平的，四周笔直，有 16 道沟，宽只有约 16 毫米。它的 8 根触手短得几乎看不见。身体里的微小藻类让它呈橙褐色。",
+    "live": "温暖的西大西洋，主要在西印度群岛和巴哈马一带。它一直不停地游，边游边转。\n\n它会在水面附近聚成巨大的一群，有的覆盖了一百万平方米。",
+    "eat": "浮游生物。伞的跳动把水拉过触手，触手把小动物麻痹，再送到嘴边。",
+    "toxic": "有，不过是它的宝宝。幼体会卡在泳衣和头发里，是“海水浴疹”最常见的原因，皮肤会起疹子、发痒。",
+    "colour": "橙褐色",
+    "note": "这个中文名是我们按英文名 thimble jellyfish起的，资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 10,
+   "beat": 1.6,
+   "flat": 1,
+   "groove": 0.36,
+   "lobes": 16,
+   "lap": 0.06,
+   "bell": {
+    "colour": "#d98a3d",
+    "light": 2
+   },
+   "marks": {
+    "count": 16,
+    "from": 0.42,
+    "to": 0.97,
+    "spread": 0,
+    "colour": "#8a4513",
+    "light": 1.5,
+    "width": 2.2
+   },
+   "warts": {
+    "count": 60,
+    "colour": "#8f4a1c",
+    "light": 0.9
+   },
+   "gonads": {
+    "count": 8,
+    "at": 0.45,
+    "length": 0.32,
+    "width": 5,
+    "colour": "#a85a24",
+    "light": 0.5
+   },
+   "tentacles": {
+    "length": 0.24,
+    "colour": "#ffd9a0",
+    "light": 1.5,
+    "width": 1.6,
+    "flare": 0.4,
+    "stiff": 1
+   },
+   "mouth": {
+    "length": 0.72,
+    "radius": 0.16,
+    "colour": "#b86a30",
+    "light": 0.14
+   }
+  },
+  "sources": [
+   "https://animaldiversity.org/accounts/Linuche_unguiculata/",
+   "https://en.wikipedia.org/wiki/Thimble_jellyfish",
+   "https://sat-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=25667",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=221098"
+  ]
+ },
+ {
+  "id": "liriope",
+  "latin": "Liriope tetraphylla",
+  "en": "Four-leaf jellyfish",
+  "group": "Hydrozoa",
+  "facts": {
+   "width_mm": {
+    "value": 20
+   },
+   "ratio": {
+    "value": 0.5
+   },
+   "tentacles": {
+    "value": 4,
+    "say": {
+     "en": "4 long tentacles",
+     "zh": "4 根长触手"
+    }
+   },
+   "colour": {
+    "value": "clear bell; green and rose-red parts"
+   }
+  },
+  "aphia": 117568,
+  "kin": [
+   "Cnidaria",
+   "Hydrozoa",
+   "Limnomedusae",
+   "Geryoniidae",
+   "Liriope",
+   "Liriope tetraphylla"
+  ],
+  "words": {
+   "en": {
+    "name": "Four-leaf jellyfish",
+    "tagline": "A thick, clear half ball 10 to 30 mm wide. Its mouth sits at the end of a long trunk, one to three times as long as the bell is high. It has four long tentacles and four flat, leaf-shaped organs, rose-red or green.",
+    "live": "In warm and tropical seas around the world, floating in huge crowds, usually near the surface.\n\nMany of its relatives start life fixed to the sea floor. This one never does: it is a jellyfish all its life.",
+    "eat": "We found no source that says what it eats. Its four long tentacles carry rings of stinging cells.",
+    "toxic": "Our sources do not mention anyone being hurt, and none says it is harmless. Its tentacles do carry stinging cells.",
+    "colour": "clear bell; green and rose-red parts"
+   },
+   "zh": {
+    "name": "四叶小舌水母",
+    "tagline": "厚厚的、透明的半球，宽 10 到 30 毫米。它的嘴长在一根长长的“象鼻”末端，长度是伞高的一到三倍。它有四根长触手，还有四片扁平的、像叶子的器官，玫瑰红色或绿色。",
+    "live": "全世界温暖和热带的海里，成大群漂浮，通常在水面附近。\n\n它的很多亲戚小时候固定在海底，它却从来不会：一辈子都是水母。",
+    "eat": "它吃什么，我们没有找到资料。它的四根长触手上有一圈圈的刺细胞。",
+    "toxic": "我们用的资料没有提到有人被它蜇伤，也没有说它完全无害。它的触手上确实有刺细胞。",
+    "colour": "透明的伞；绿色和玫瑰红的器官",
+    "note": "“四叶”来自拉丁名 tetraphylla（四片叶子的）；这个中文名我们还没有在资料库里核实到。"
+   }
+  },
+  "draw": {
+   "view": 22,
+   "beat": 2,
+   "lobes": 8,
+   "lap": 0.02,
+   "bell": {
+    "colour": "#d5ecea",
+    "light": 1.7
+   },
+   "canals": {
+    "count": 4,
+    "from": 0.05,
+    "to": 0.97,
+    "colour": "#8ff0b0",
+    "light": 0.8,
+    "width": 1.4
+   },
+   "gonads": {
+    "count": 4,
+    "at": 0.62,
+    "length": 0.34,
+    "width": 17,
+    "colour": "#46e08a",
+    "light": 0.42
+   },
+   "tentacles": {
+    "turn": 0.45,
+    "length": 2.4,
+    "colour": "#ff7f9f",
+    "light": 1.8,
+    "width": 1.8,
+    "flare": 0.45,
+    "uneven": 0.25,
+    "beads": 0.1,
+    "bulb": "#ff5f86",
+    "bulbSize": 2.2
+   },
+   "mouth": {
+    "length": 1.7,
+    "radius": 0.075,
+    "colour": "#d8f5e6",
+    "light": 0.16,
+    "end": {
+     "colour": "#ff6f93",
+     "light": 0.34
+    }
+   }
+  },
+  "sources": [
+   "https://ns-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=131848",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117568"
+  ]
+ },
+ {
+  "id": "mastigias",
+  "latin": "Mastigias papua",
+  "en": "Spotted jelly",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 100
+   },
+   "ratio": {
+    "value": 0.5
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 8
+   },
+   "colour": {
+    "value": "blue-green to olive, with pale spots"
+   }
+  },
+  "aphia": 220485,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Rhizostomeae",
+   "Mastigiidae",
+   "Mastigias",
+   "Mastigias papua"
+  ],
+  "words": {
+   "en": {
+    "name": "Spotted jelly",
+    "tagline": "A half ball, usually about 10 cm wide, blue-green to olive, with pale spots all over. It has 8 frilly arms instead of tentacles, and each ends in a club.",
+    "live": "From Japan to Australia and from the western Indian Ocean to Fiji. In Palau, some live cut off in salty lakes and have become different from the ones in the sea.\n\nTiny algae live inside it. By day it swims near the surface and follows the sun, so the algae get light; at night it sinks.",
+    "eat": "Most of its food comes from the algae inside it. The rest, about thirty percent, is tiny drifting life, caught by the many small mouths on its arms.",
+    "toxic": "It depends on where it lives. In the sea it can cause a rash, bad itching and sickness. The ones in the closed lakes have almost lost their sting and are harmless to touch.",
+    "colour": "blue-green to olive, with pale spots"
+   },
+   "zh": {
+    "name": "巴布亚硝水母",
+    "tagline": "一个半球，通常宽约 10 厘米，蓝绿色到橄榄绿，布满浅色斑点。它没有触手，有 8 条带褶边的口腕，每条末端是一个棒头。",
+    "live": "从日本到澳大利亚，从西印度洋到斐济。在帕劳，有些住在与海隔开的咸水湖里，已经变得和海里的不一样了。\n\n它的身体里住着很小的藻类。白天它在水面附近追着太阳游，让藻类晒到光；晚上沉下去。",
+    "eat": "大部分养分来自身体里的藻类。其余大约三成是微小的浮游生物，由口腕上许多小小的嘴吃进去。",
+    "toxic": "要看它住在哪里。海里的可能让人起疹子、非常痒、恶心。封闭湖里的几乎失去了蜇刺，摸了也没事。",
+    "colour": "蓝绿色到橄榄绿，带浅色斑点",
+    "note": "也叫珍珠水母。"
+   }
+  },
+  "draw": {
+   "view": 2,
+   "beat": 2.2,
+   "lobes": 16,
+   "lap": 0.05,
+   "bell": {
+    "colour": "#3fae9a",
+    "light": 1.5
+   },
+   "crown": {
+    "to": 0.9,
+    "colour": "#2f8f86",
+    "light": 0.07
+   },
+   "warts": {
+    "count": 34,
+    "colour": "#fffbe0",
+    "light": 5
+   },
+   "arms": {
+    "thick": 1,
+    "count": 8,
+    "at": 0.25,
+    "flare": 0.3,
+    "length": 2.1,
+    "width": 0.22,
+    "frill": 44,
+    "colour": "#b9c45c",
+    "light": 0.13,
+    "club": {
+     "colour": "#8fd8ff",
+     "light": 0.2,
+     "width": 0.4
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spotted_jelly",
+   "https://animaldiversity.org/accounts/Mastigias_papua/",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220485"
+  ]
+ },
+ {
   "id": "nemopilema",
   "latin": "Nemopilema nomurai",
   "en": "Nomura's jellyfish",
@@ -1092,6 +1885,211 @@ window.SPECIES = [
    "https://en.wikipedia.org/wiki/Nemopilema_nomurai",
    "https://en.wikipedia.org/wiki/Rhizostomeae",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290453"
+  ]
+ },
+ {
+  "id": "neoturris",
+  "latin": "Neoturris pileata",
+  "en": "Capped jellyfish",
+  "group": "Hydrozoa",
+  "facts": {
+   "width_mm": {
+    "value": 25
+   },
+   "ratio": {
+    "value": 1.35
+   },
+   "tentacles": {
+    "value": 70,
+    "say": {
+     "en": "60 to 80 tentacles, 64 drawn",
+     "zh": "60 到 80 根触手，画了 64 根"
+    }
+   },
+   "colour": {
+    "value": "raisin-red stomach, orange rim"
+   }
+  },
+  "aphia": 117796,
+  "kin": [
+   "Cnidaria",
+   "Hydrozoa",
+   "Anthoathecata",
+   "Pandeidae",
+   "Neoturris",
+   "Neoturris pileata"
+  ],
+  "words": {
+   "en": {
+    "name": "Capped jellyfish",
+    "tagline": "A thin, clear bell up to 25 mm wide with a solid point on top, like a pointed hat; with the point it can be 40 mm high. Inside hangs a big, folded, raisin-coloured stomach. Around the rim crowd 60 to 80 tentacles with orange roots.",
+    "live": "In the North Atlantic, the Mediterranean, the South Atlantic and the Indo-Pacific. In the North Sea the young appear in May, and grown ones are found from July to September.",
+    "eat": "We found no source that says what it eats. The food goes in through a mouth with very folded lips.",
+    "toxic": "Our sources do not mention anyone being hurt, and none says it is harmless.",
+    "colour": "raisin-red stomach, orange rim"
+   },
+   "zh": {
+    "name": "尖帽水母",
+    "tagline": "又薄又透明的伞，最宽 25 毫米，顶上有一个实心的尖，像一顶尖帽子；连尖一起可以高到 40 毫米。里面挂着一个大大的、有褶皱的、葡萄干色的胃。边缘挤着 60 到 80 根触手，根部橙色。",
+    "live": "北大西洋、地中海、南大西洋，以及印度洋—太平洋。在北海，幼体五月出现，成体在七月到九月之间看到。",
+    "eat": "它吃什么，我们没有找到资料。食物从一张唇边有很多褶皱的嘴进去。",
+    "toxic": "我们用的资料没有提到有人被它蜇伤，也没有说它完全无害。",
+    "colour": "葡萄干红的胃，橙色的边缘",
+    "note": "这个中文名是我们按它头顶的尖起的，资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 9,
+   "beat": 2.1,
+   "lobes": 16,
+   "lap": 0.02,
+   "point": 0.55,
+   "knob": 0.34,
+   "bell": {
+    "colour": "#dfe3ea",
+    "light": 1.75
+   },
+   "canals": {
+    "count": 4,
+    "from": 0.12,
+    "to": 0.97,
+    "colour": "#e8b9a0",
+    "light": 0.6,
+    "width": 1.6
+   },
+   "gonads": {
+    "count": 8,
+    "sets": 4,
+    "at": 0.17,
+    "length": 1.55,
+    "width": 10,
+    "colour": "#c03a50",
+    "light": 0.34
+   },
+   "tentacles": {
+    "length": 1.9,
+    "colour": "#ffc08a",
+    "light": 1.5,
+    "width": 1.2,
+    "flare": 0.45,
+    "uneven": 0.4,
+    "bulb": "#ff8a1e",
+    "bulbSize": 2
+   },
+   "mouth": {
+    "length": 2,
+    "radius": 0.3,
+    "colour": "#a03350",
+    "light": 0.24
+   }
+  },
+  "sources": [
+   "https://sat-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=25400",
+   "https://ns-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=131707",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117796"
+  ]
+ },
+ {
+  "id": "olindias",
+  "latin": "Olindias formosus",
+  "en": "Flower hat jelly",
+  "group": "Hydrozoa",
+  "facts": {
+   "width_mm": {
+    "value": 150
+   },
+   "ratio": {
+    "value": 0.5
+   },
+   "tentacles": {
+    "value": 14,
+    "say": {
+     "en": "100 to 300 short tentacles on top, 60 drawn",
+     "zh": "伞上有 100 到 300 根短触手，画了 60 根"
+    }
+   },
+   "colour": {
+    "value": "clear bell, dark tentacles with bright pink tips"
+   }
+  },
+  "aphia": 719740,
+  "kin": [
+   "Cnidaria",
+   "Hydrozoa",
+   "Limnomedusae",
+   "Olindiidae",
+   "Olindias",
+   "Olindias formosus"
+  ],
+  "words": {
+   "en": {
+    "name": "Flower hat jelly",
+    "tagline": "A see-through bell up to 15 cm wide, covered in 100 to 300 short, dark tentacles with bright pink tips. In the dark the tips glow green. Only 10 to 15 longer tentacles hang from the rim and catch food.",
+    "live": "Off central and southern Japan and South Korea's Jeju Island. By day it rests on the bottom among rocks or seaweed; at night it swims up to hunt.\n\nAdults live only a few months and are mostly seen from December to July.",
+    "eat": "Mostly small fish. The glow of its tentacles seems to draw them closer. The long tentacles sting them and pull them to the mouth.",
+    "toxic": "Yes. The sting usually hurts a little and leaves a rash. One person in Japan is known to have died from it.",
+    "colour": "clear bell, dark tentacles with bright pink tips"
+   },
+   "zh": {
+    "name": "花笠水母",
+    "tagline": "透明的伞，最宽 15 厘米，上面长满 100 到 300 根深色的短触手，尖端是亮粉色，在黑暗中会发绿光。只有 10 到 15 根较长的触手从边缘垂下来捕食。",
+    "live": "日本中部和南部，还有韩国济州岛附近。白天它在海底的岩石或海藻间休息，晚上游上来捕食。\n\n成体只能活几个月，大多在十二月到七月之间看到。",
+    "eat": "主要吃小鱼。触手的光似乎会把小鱼引过来，长触手把它们蜇住，再拉到嘴边。",
+    "toxic": "有。被蜇后通常有点疼，会起疹子。日本有过一例死亡记录。",
+    "colour": "透明的伞，深色触手，尖端亮粉色"
+   }
+  },
+  "draw": {
+   "view": 12,
+   "beat": 2.6,
+   "lobes": 12,
+   "lap": 0.03,
+   "bell": {
+    "colour": "#e6d3dc",
+    "light": 1.25
+   },
+   "canals": {
+    "count": 6,
+    "from": 0.05,
+    "to": 0.95,
+    "colour": "#ff9f8f",
+    "light": 0.7,
+    "width": 1.4
+   },
+   "tufts": {
+    "count": 46,
+    "from": 0.3,
+    "to": 0.99,
+    "length": 0.52,
+    "flare": 2.4,
+    "colour": "#7a3f74",
+    "light": 0.6,
+    "width": 1.2,
+    "tip": "#ff3fa4",
+    "tipSize": 2.8
+   },
+   "tentacles": {
+    "length": 1.7,
+    "colour": "#ffb0d0",
+    "light": 1.3,
+    "width": 1.5,
+    "flare": 0.35,
+    "uneven": 0.5,
+    "beads": 0.12,
+    "tip": "#7dff9a"
+   },
+   "mouth": {
+    "length": 0.5,
+    "radius": 0.1,
+    "colour": "#ff9f8f",
+    "light": 0.12
+   }
+  },
+  "sources": [
+   "https://animaldiversity.org/accounts/Olindias_formosa/",
+   "https://archive.org/stream/medusaeofworld02mayo/medusaeofworld02mayo_djvu.txt",
+   "https://en.wikipedia.org/wiki/Flower_hat_jelly",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=719740"
   ]
  },
  {
@@ -1729,6 +2727,93 @@ window.SPECIES = [
   ]
  },
  {
+  "id": "solmissus",
+  "latin": "Solmissus incisa",
+  "en": "Dinner plate jelly",
+  "group": "Hydrozoa",
+  "facts": {
+   "width_mm": {
+    "value": 100
+   },
+   "ratio": {
+    "value": 0.2,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 24
+   },
+   "colour": {
+    "value": "almost colourless, pale white middle"
+   }
+  },
+  "aphia": 117504,
+  "kin": [
+   "Cnidaria",
+   "Hydrozoa",
+   "Narcomedusae",
+   "Cuninidae",
+   "Solmissus",
+   "Solmissus incisa"
+  ],
+  "words": {
+   "en": {
+    "name": "Dinner plate jelly",
+    "tagline": "Flat and round like a plate, and almost colourless; big ones are more than 10 cm across. Its 22 to 24 long tentacles do not grow from the rim but higher up. It often holds them out in front as it swims.",
+    "live": "In deep water around the world, mostly 300 to 700 m down.\n\nMany jellyfish begin as small animals fixed to the sea floor. This one skips that and drifts in open water all its life.",
+    "eat": "Mostly other soft drifters: salps, siphonophores and other jellyfish. It hunts them actively. One caught off Japan at 573 m had a whole fish in its stomach.",
+    "toxic": "Our sources do not mention anyone being hurt, and none says it is harmless. It lives far below where people swim.",
+    "colour": "almost colourless, pale white middle"
+   },
+   "zh": {
+    "name": "餐盘水母",
+    "tagline": "又平又圆，像一个盘子，几乎没有颜色；大的宽度超过 10 厘米。22 到 24 根长触手不是长在边缘，而是长在更高的地方。游动时，它常常把触手伸在前面。",
+    "live": "全世界的深水里，大多在 300 到 700 米深。\n\n很多水母小时候是固定在海底的小动物。它跳过了这一步，一辈子都在开阔的水里漂游。",
+    "eat": "主要吃别的软软的漂浮动物：樽海鞘、管水母和别的水母。它会主动追捕。在日本附近 573 米深处抓到的一只，胃里有一整条鱼。",
+    "toxic": "我们用的资料没有提到有人被它蜇伤，也没有说它完全无害。它住的地方比人游泳的地方深得多。",
+    "colour": "几乎无色，中间淡白",
+    "note": "这个中文名是我们按英文名 dinner plate jelly起的，资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 20,
+   "beat": 2.4,
+   "lobes": 24,
+   "lap": 0.1,
+   "bell": {
+    "colour": "#c4dcf0",
+    "light": 1.9
+   },
+   "gonads": {
+    "count": 24,
+    "at": 0.42,
+    "length": 0.17,
+    "width": 8,
+    "colour": "#f2f7ff",
+    "light": 0.4
+   },
+   "tentacles": {
+    "at": 0.6,
+    "up": 1,
+    "flare": 1.1,
+    "length": 1.5,
+    "colour": "#e6f1ff",
+    "light": 1.5,
+    "width": 1.5,
+    "uneven": 0.3
+   },
+   "mouth": {
+    "length": 0.22,
+    "radius": 0.3,
+    "colour": "#ffffff",
+    "light": 0.08
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Solmissus_incisa",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117504"
+  ]
+ },
+ {
   "id": "stomolophus",
   "latin": "Stomolophus meleagris",
   "en": "Cannonball jellyfish",
@@ -1806,6 +2891,89 @@ window.SPECIES = [
    "https://animaldiversity.org/accounts/Stomolophus_meleagris/",
    "https://en.wikipedia.org/wiki/Stomolophus_meleagris",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=291140"
+  ]
+ },
+ {
+  "id": "tiburonia",
+  "latin": "Tiburonia granrojo",
+  "en": "Big red jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 1000
+   },
+   "ratio": {
+    "value": 0.55,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 6
+   },
+   "colour": {
+    "value": "deep red"
+   }
+  },
+  "aphia": 291224,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Semaeostomeae",
+   "Ulmaridae",
+   "Tiburonia",
+   "Tiburonia granrojo"
+  ],
+  "words": {
+   "en": {
+    "name": "Big red jellyfish",
+    "tagline": "A deep red giant that can grow to 1 metre across. It has no tentacles at all: just 4 to 7 thick, fleshy arms. \"Granrojo\" means \"big red\" in Spanish.",
+    "live": "In the deep Pacific, 600 to 1,500 m down: off Hawaii, Japan, Monterey Bay and the Gulf of California.\n\nIt was only named in 2003. When our source was written, only 23 had ever been seen, and just one small one had been brought up.",
+    "eat": "We found no source that says what it eats. It has thick arms where most jellyfish have tentacles.",
+    "toxic": "Our sources do not mention anyone being hurt, and none says it is harmless. It lives far below where people swim.",
+    "colour": "deep red"
+   },
+   "zh": {
+    "name": "大红水母",
+    "tagline": "深红色的巨水母，最宽能长到 1 米。它完全没有触手，只有 4 到 7 条又粗又厚的口腕。拉丁名里的 granrojo 在西班牙语里就是“大红”。",
+    "live": "太平洋的深处，600 到 1,500 米：夏威夷、日本、蒙特雷湾和加利福尼亚湾附近。\n\n它 2003 年才有名字。我们用的资料写成时，人们一共只见过 23 只，只采到过一只小的。",
+    "eat": "它吃什么，我们没有找到资料。别的水母长触手的地方，它长的是粗粗的口腕。",
+    "toxic": "我们用的资料没有提到有人被它蜇伤，也没有说它完全无害。它住的地方比人游泳的地方深得多。",
+    "colour": "深红色",
+    "note": "这个中文名是我们按它的英文名和拉丁名起的，资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 5,
+   "beat": 4.6,
+   "lobes": 12,
+   "lap": 0.03,
+   "bell": {
+    "colour": "#c8191c",
+    "light": 2.4
+   },
+   "crown": {
+    "to": 0.8,
+    "colour": "#a80f14",
+    "light": 0.2
+   },
+   "arms": {
+    "thick": 1,
+    "count": 6,
+    "at": 0.3,
+    "flare": 0.5,
+    "length": 2,
+    "width": 0.34,
+    "frill": 9,
+    "smooth": 1,
+    "colour": "#ff4a3d",
+    "light": 0.42
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiburonia",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=291224"
   ]
  },
  {
