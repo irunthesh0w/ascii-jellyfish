@@ -55,7 +55,9 @@ window.NAMES_ZH = {
  "Carukiidae": "马洛水母科",
  "Malo": "马洛水母属",
  "Leptobrachidae": "丝带水母科",
- "Thysanostoma": "丝带水母属"
+ "Thysanostoma": "丝带水母属",
+ "Aeginidae": "间囊水母科",
+ "Aegina": "间囊水母属"
 };
 window.SPECIES = [
  {
@@ -145,6 +147,100 @@ window.SPECIES = [
    "https://www.aquariumofpacific.org/onlinelearningcenter/species/black_sea_nettle",
    "https://en.wikipedia.org/wiki/Chrysaora_achlyos",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287202"
+  ]
+ },
+ {
+  "id": "aegina",
+  "latin": "Aegina citrea",
+  "en": "Lemon jelly",
+  "group": "Hydrozoa",
+  "facts": {
+   "width_mm": {
+    "value": 30
+   },
+   "ratio": {
+    "value": 0.4
+   },
+   "tentacles": {
+    "value": 4
+   },
+   "colour": {
+    "value": "lemon yellow"
+   }
+  },
+  "aphia": 117263,
+  "kin": [
+   "Cnidaria",
+   "Hydrozoa",
+   "Narcomedusae",
+   "Aeginidae",
+   "Aegina",
+   "Aegina citrea"
+  ],
+  "words": {
+   "en": {
+    "name": "Lemon jelly",
+    "tagline": "A small, lemon-yellow deep-sea jelly, 2 to 5 cm wide. Its 4 long tentacles do not grow from the rim but about halfway up the bell, and it holds them out in front as it swims.",
+    "live": "In the open sea around the world, mostly in the deep. People have found it from the surface down to the bathypelagic zone, 1,000 to 4,000 m below the surface.\n\nMolecular work has shown that what was once called a single species is more than one closely related form.",
+    "eat": "Other soft drifters, including jellyfish. Narcomedusae use their tentacles to catch large, fast-moving prey, and their close relatives are known to prey upon salps and other medusae. It holds its four tentacles up in front of the bell as it swims, and anything that touches them is caught.",
+    "toxic": "Our sources do not mention anyone being hurt, and none says it is harmless. It lives far below where people swim, so nobody meets it by accident.",
+    "colour": "lemon yellow, especially on the tentacles"
+   },
+   "zh": {
+    "name": "柠檬水母",
+    "tagline": "一只小小的、柠檬黄色的深海水母，宽 2 到 5 厘米。4 根长触手不是长在边缘，而是大约在伞的半腰长出来，游动时它把触手伸在前面。",
+    "live": "全世界的开阔海域，大多在深处。人们从海面一直到 1,000 到 4,000 米深的午夜带都见过它。\n\n过去以为是一个种，分子研究显示其实不止一个长得几乎一模一样的近亲。",
+    "eat": "别的软软的漂浮动物，包括水母。筐水母目的成员用触手捕捉又大又快的猎物，近亲物种以樽海鞘和别的水母为食。它把四根触手伸在伞的前面游动，碰到触手的东西就被抓住。",
+    "toxic": "我们用的资料没有提到有人被它蜇伤，也没有说它完全无害。它住的地方比人游泳的地方深得多，不会偶然遇到。",
+    "colour": "柠檬黄，触手尤其明显",
+    "note": "这个中文名是我们按英文名 lemon jelly 起的；拉丁学名 citrea 的意思就是“柠檬色的”。资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 18,
+   "beat": 2.6,
+   "flat": 1,
+   "lobes": 4,
+   "lap": 0.08,
+   "bell": {
+    "colour": "#f6e58d",
+    "light": 1.2
+   },
+   "gonads": {
+    "count": 8,
+    "at": 0.38,
+    "length": 0.22,
+    "width": 6,
+    "colour": "#f5c40b",
+    "light": 1
+   },
+   "tentacles": {
+    "at": 0.5,
+    "up": 1,
+    "stiff": 1,
+    "flare": 0.9,
+    "length": 0.7,
+    "colour": "#f5c40b",
+    "light": 1.15,
+    "width": 1.8,
+    "uneven": 0.15
+   },
+   "mouth": {
+    "length": 0.2,
+    "radius": 0.28,
+    "colour": "#fffbd0",
+    "light": 0.12
+   }
+  },
+  "sources": [
+   "https://archive.org/stream/medusaeofworld0002maye/medusaeofworld0002maye_djvu.txt",
+   "https://en.wikipedia.org/wiki/Narcomedusae",
+   "https://en.wikipedia.org/wiki/Aeginidae",
+   "https://en.wikipedia.org/wiki/Solmissus_incisa",
+   "https://en.wikipedia.org/wiki/Aegina_citrea",
+   "https://en.wikipedia.org/wiki/Bathypelagic_zone",
+   "https://en.wikipedia.org/wiki/Aegina_rosea",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117263"
   ]
  },
  {
@@ -508,6 +604,108 @@ window.SPECIES = [
    "https://sat-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=25663",
    "https://en.wikipedia.org/wiki/Atolla_wyvillei",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135282"
+  ]
+ },
+ {
+  "id": "aurelia",
+  "latin": "Aurelia labiata",
+  "en": "Pacific moon jelly",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 450
+   },
+   "ratio": {
+    "value": 0.35,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 160,
+    "guess": true
+   },
+   "arms": {
+    "value": 4
+   },
+   "colour": {
+    "value": "translucent, pale, with four horseshoe gonads showing through"
+   }
+  },
+  "aphia": 287213,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Semaeostomeae",
+   "Ulmaridae",
+   "Aurelia",
+   "Aurelia labiata"
+  ],
+  "words": {
+   "en": {
+    "name": "Pacific moon jelly",
+    "tagline": "A pale, translucent moon jelly up to 45 cm wide, with a bell that indents at 16 points around its edge. The 4 horseshoe-shaped gonads show through the top.",
+    "live": "In the northeastern Pacific, from the northern coast of California up through Canada and into Alaska. An inshore jelly, often found in estuaries and harbours, happy in water that is much less salty than the open sea.\n\nIt can swim with purpose: pulsing one way to escape a predator or reach food, or up and down to steer clear of rocky walls and fresher water. Asexual budding at the polyp stage speeds up as the water warms.",
+    "eat": "Mostly zooplankton: tiny drifting animals caught on the carpet of short fine tentacles around the rim. Sometimes other soft drifters too, like small hydromedusae and comb jellies. The oral arms sweep the food toward the central mouth.",
+    "toxic": "Very mild. Moon jellies lack the long, potent stinging tentacles of many other jellyfish, and the sting leaves most people with little or no reaction. Sea turtles eat them whole and are not bothered by their sting.",
+    "colour": "translucent, pale, with four horseshoe gonads showing through"
+   },
+   "zh": {
+    "name": "太平洋海月水母",
+    "tagline": "一只苍白、半透明的海月水母，伞最大 45 厘米宽，边缘向内凹出 16 个缺口。顶上可以看到 4 个马蹄形的生殖腺。",
+    "live": "东北太平洋，从加州北部一直往北到加拿大和阿拉斯加。它靠岸生活，常出现在河口和港湾里，比大多数水母更能忍受不太咸的水。\n\n它游得有方向：跳动伞可以躲开捕食者或追上食物，也可以上下移动，避开岩壁和更淡的水。水变暖时，它在水螅体阶段的无性出芽会更快。",
+    "eat": "主要吃浮游动物：小小的漂浮小动物，被伞缘那一圈短短的细触手黏住。偶尔也吃别的软软的漂浮者，比如小水螅水母和栉水母。口腕再把食物扫向中间的嘴。",
+    "toxic": "很轻。海月水母没有许多其他水母那样又长又毒的触手，被蜇多数人几乎没有反应。海龟整只吞下它们也不会被蜇到。",
+    "colour": "半透明、苍白，顶上透出 4 个马蹄形生殖腺",
+    "note": "属名 Aurelia 对应中文“海月水母属”；labiata 意为“有唇的”，指它伸长的口腕。资料库里暂时没有查到这一种的通用中文名，这里按分布加属名译为“太平洋海月水母”。"
+   }
+  },
+  "draw": {
+   "view": 12,
+   "beat": 3.2,
+   "lobes": 16,
+   "lap": 0.04,
+   "bell": {
+    "colour": "#d8e6f2",
+    "light": 1.25
+   },
+   "rim": {
+    "colour": "#aac4dc",
+    "light": 0.85,
+    "from": 0.88
+   },
+   "canals": {
+    "count": 16,
+    "colour": "#b9cfe2",
+    "light": 0.7,
+    "from": 0.15,
+    "to": 0.82,
+    "width": 0.6
+   },
+   "gonads": {
+    "count": 4,
+    "at": 0.38,
+    "length": 0.32,
+    "width": 0.22,
+    "colour": "#e8a7b4",
+    "light": 0.95
+   },
+   "tentacles": {
+    "length": 0.35,
+    "colour": "#bcd1e3",
+    "light": 0.7,
+    "width": 0.4
+   },
+   "arms": {
+    "count": 4,
+    "length": 1.4,
+    "width": 0.22,
+    "colour": "#dfeaf3",
+    "light": 1
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aurelia_labiata",
+   "https://en.wikipedia.org/wiki/Aurelia_(cnidarian)",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287213"
   ]
  },
  {
@@ -1168,6 +1366,87 @@ window.SPECIES = [
   ]
  },
  {
+  "id": "clytia",
+  "latin": "Clytia hemisphaerica",
+  "en": "Hemisphaerica jelly",
+  "group": "Hydrozoa",
+  "facts": {
+   "width_mm": {
+    "value": 10
+   },
+   "ratio": {
+    "value": 0.5
+   },
+   "tentacles": {
+    "value": 32
+   },
+   "colour": {
+    "value": "clear, almost entirely transparent"
+   }
+  },
+  "aphia": 117368,
+  "kin": [
+   "Cnidaria",
+   "Hydrozoa",
+   "Leptothecata",
+   "Campanulariidae",
+   "Clytia",
+   "Clytia hemisphaerica"
+  ],
+  "words": {
+   "en": {
+    "name": "Hemisphaerica jelly",
+    "tagline": "A tiny see-through jellyfish, about 1 cm across, shaped like a neat half-sphere with around 32 fine tentacles around the rim.",
+    "live": "Found in the Mediterranean Sea and the North-East Atlantic Ocean. The jellyfish you see swimming is only one half of its life: it also grows as a small polyp fixed to the sea floor, which can extend a stolon to form a connected colony of multiple polyps, and these colonies bud off the tiny medusae.\n\nBecause it is small, see-through, and easy to keep, it has emerged as a promising model organism for scientists who study how animal bodies are built.",
+    "eat": "Small drifting animals that touch its tentacles. The tentacles are covered in stinging nematocyte cells, each with a pressurized capsule, a rapid-firing, harpoon-like dart and lethal toxins made for killing prey. In the lab, an adult medusa can be fed with Artemia larvae.",
+    "toxic": "No real danger to people. Its stinging cells are made for very small prey, and the medusa is only about 1 cm across, so you are unlikely to feel it. Wikipedia does not list it as harmful to humans.",
+    "colour": "clear, almost entirely transparent, with four pale gonads along the radial canals"
+   },
+   "zh": {
+    "name": "半球美螅水母",
+    "tagline": "一种极小的透明水母，直径约 1 厘米，伞像一个整齐的半球，边缘有约 32 条细触手。",
+    "live": "分布在地中海和东北大西洋。你看到在水里游的水母只是它一半的生活：它另一半以小小的水螅体固定在海底，可以伸出匍匐茎，长成一丛相连的群体，再由群体分出一只只小水母。\n\n因为它个头小、透明、容易饲养，已经成为科学家研究动物身体发育的常用模式生物。",
+    "eat": "靠触手碰到的漂浮小动物。触手上布满刺细胞，每个刺细胞里有一个带压力的囊、一支快速发射的鱼叉状倒刺和用于杀死猎物的毒液。在实验室里，成体水母可以用卤虫（Artemia）幼体喂养。",
+    "toxic": "对人基本没有危险。它的刺细胞是为很小的猎物准备的，加上伞只有约 1 厘米，一般你感觉不到。维基百科没有把它列为对人有害。",
+    "colour": "清澈，几乎完全透明，沿着 4 条辐管有 4 个淡色的生殖腺",
+    "note": "属名 Clytia 和科名 Campanulariidae 目前没有公认的通用中文名：此处把种加词 hemisphaerica（半球形）直译成“半球”，属名按发育生物学文献常见的“美螅属”译法暂译，整体作“半球美螅水母”，仅供参考。"
+   }
+  },
+  "draw": {
+   "view": 15,
+   "beat": 3,
+   "lobes": 32,
+   "bell": {
+    "colour": "#eaf4ff",
+    "light": 1.25
+   },
+   "warts": {
+    "count": 0,
+    "colour": "#eaf4ff",
+    "light": 1.1
+   },
+   "tentacles": {
+    "value": 32,
+    "length": 1.6,
+    "colour": "#cfe3f2",
+    "light": 1,
+    "width": 0.5
+   },
+   "arms": {
+    "count": 4,
+    "length": 0.6,
+    "width": 0.22,
+    "colour": "#d8eaf5",
+    "light": 0.7,
+    "note": "four-lipped mouth centered under four gonads along four radial canals"
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clytia_hemisphaerica",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117368"
+  ]
+ },
+ {
   "id": "cotylorhiza",
   "latin": "Cotylorhiza tuberculata",
   "en": "Fried egg jellyfish",
@@ -1509,6 +1788,90 @@ window.SPECIES = [
    "https://sat-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=25682",
    "https://en.wikipedia.org/wiki/Deepstaria_enigmatica",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135307"
+  ]
+ },
+ {
+  "id": "desmonema",
+  "latin": "Desmonema gaudichaudi",
+  "en": "Southern lion's mane",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 200
+   },
+   "ratio": {
+    "value": 0.3,
+    "guess": true
+   },
+   "lobes": {
+    "value": 32
+   },
+   "tentacles": {
+    "value": 192
+   },
+   "arms": {
+    "value": 4
+   },
+   "colour": {
+    "value": "pale with dark spots, or uniformly maroon, brown or violet"
+   }
+  },
+  "aphia": 289804,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Semaeostomeae",
+   "Cyaneidae",
+   "Desmonema",
+   "Desmonema gaudichaudi"
+  ],
+  "words": {
+   "en": {
+    "name": "Southern lion's mane",
+    "tagline": "A striking southern cousin of the lion's mane jellyfish. The bell is usually 10 to 20 cm wide, with 32 lobes around the edge, each carrying a small cluster of five to seven tentacles in a single row. Colour ranges from pale with dark spots to a solid maroon, brown or violet.",
+    "live": "In the colder coastal waters of the Southern Hemisphere. It is one of the most common jellyfish around New Zealand, and vagrants drift north along the Australian coast as far as Cape Tribulation.\n\nLike other members of its family, it is a slow pulser and mostly rides the currents.",
+    "eat": "Small drifting animals that brush against its tentacles. The 4 long oral arms then carry the catch to the central mouth.",
+    "toxic": "Mild. Contact with the tentacles can cause irritation or a mild sting, but it is generally harmless to humans. Still, do not touch one on the beach.",
+    "colour": "pale with dark spots, or uniformly maroon, brown or violet"
+   },
+   "zh": {
+    "name": "南方狮鬃水母",
+    "tagline": "狮鬃水母在南半球的近亲。伞通常 10 到 20 厘米宽，边缘有 32 个凸出的小叶，每一叶上挂着五到七根排成一列的触手。颜色从带黑斑的淡色，到整只呈栗红、棕或紫色都有。",
+    "live": "南半球较冷的近岸海域。它是新西兰周围最常见的水母之一，偶尔会随海流漂到澳大利亚东岸，最远到过凯恩斯以北的热带角。\n\n和同科的亲戚一样，它跳动得慢，主要靠海流四处走。",
+    "eat": "漂浮的小动物碰到触手后被粘住。然后 4 条长长的口腕把猎物送到伞下中间的嘴边。",
+    "toxic": "轻微。碰到触手会有点刺痒或轻微蜇感，一般对人无害。沙滩上遇到也不要碰。",
+    "colour": "带黑斑的淡色，或整只的栗红、棕或紫色",
+    "note": "属名 Desmonema 在中文资料库里暂时没有通用译名；这里按它与 Cyanea（狮鬃水母属）同科、并分布在南半球，试译为“南方狮鬃水母”。英文维基另称它为“spotted jellyfish”（斑点水母）。"
+   }
+  },
+  "draw": {
+   "view": 14,
+   "beat": 4,
+   "lobes": 32,
+   "lap": 0.1,
+   "bell": {
+    "colour": "#7a2e4a",
+    "light": 1.15
+   },
+   "tentacles": {
+    "clusters": 32,
+    "at": 0.72,
+    "length": 2.6,
+    "colour": "#9a3f5e",
+    "light": 0.55,
+    "width": 0.8
+   },
+   "arms": {
+    "count": 4,
+    "length": 2,
+    "width": 0.4,
+    "colour": "#8a4a2e",
+    "light": 0.65
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Desmonema_gaudichaudi",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289804"
   ]
  },
  {
@@ -2284,6 +2647,100 @@ window.SPECIES = [
   ]
  },
  {
+  "id": "nausithoe",
+  "latin": "Nausithoe punctata",
+  "en": "Crown jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 15
+   },
+   "ratio": {
+    "value": 0.3
+   },
+   "tentacles": {
+    "value": 8
+   },
+   "colour": {
+    "value": "transparent"
+   }
+  },
+  "aphia": 135290,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Coronatae",
+   "Nausithoidae",
+   "Nausithoe",
+   "Nausithoe punctata"
+  ],
+  "words": {
+   "en": {
+    "name": "Crown jellyfish",
+    "tagline": "A tiny crown from the open sea, 0.9 to 1.5 cm wide with a thick central disc and a ring-shaped groove that gives the crown jellyfish its name.",
+    "live": "In warm and mild seas around the world, it is a widespread, surface-swimming jelly that has been reported in all oceans. It drifts in open water.\n\nIt swims with slow pulses of its small flat bell.",
+    "eat": "Zooplankton: the tiny animals drifting with it. Like other true jellies, it uses its tentacles to strain small drifting prey from the water as the bell pulses past.",
+    "toxic": "Our sources do not say anyone has been stung by this species. Like all its relatives it still has stinging cells, so just look.",
+    "colour": "transparent"
+   },
+   "zh": {
+    "name": "点冠水母",
+    "tagline": "一顶来自开阔海的小小王冠，宽 0.9 到 1.5 厘米，中间的圆盘厚厚的，外圈有一道沟——这就是“冠水母”名字的来源。",
+    "live": "全世界温暖和温和的海里都有，它分布很广，是一种在表层游动的水母，各大洋都有记录。它在开阔水域漂动。\n\n它靠扁扁的小伞慢慢跳动前进。",
+    "eat": "浮游动物：和它一起漂着的小小动物。和其他真水母一样，它靠触手把水里小小的漂浮猎物带过来，伞每跳一下就捞一次。",
+    "toxic": "我们用的资料没有提到有人被这种水母蜇伤。它和亲戚们一样有刺细胞，看看就好。",
+    "colour": "透明",
+    "note": "资料库里没有查到这一种确定的中文通用名。属名 Nausithoe 一般跟着 Coronatae（冠水母目）译作“冠水母”，种加词 punctata 的意思是“有点的 / 点状的”，所以这里暂译“点冠水母”。"
+   }
+  },
+  "draw": {
+   "view": 10,
+   "beat": 3.2,
+   "point": 0.15,
+   "groove": 0.55,
+   "lobes": 16,
+   "lap": 0.14,
+   "bell": {
+    "colour": "#eaf0f4",
+    "light": 1.6
+   },
+   "tentacles": {
+    "length": 0.9,
+    "colour": "#c9d4dc",
+    "light": 1.1,
+    "width": 1.6,
+    "flare": 0.3,
+    "up": 0.2,
+    "stiff": 0.6,
+    "slots": 8,
+    "uneven": 0.1
+   },
+   "gonads": {
+    "count": 8,
+    "at": 0.45,
+    "length": 0.32,
+    "width": 1.3,
+    "colour": "#a05a30",
+    "light": 0.7
+   },
+   "mouth": {
+    "length": 0.6,
+    "radius": 0.28,
+    "colour": "#6b3a22",
+    "light": 0.4
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nausithoe_punctata",
+   "https://archive.org/stream/medusaeofworld03mayo/medusaeofworld03mayo_djvu.txt",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135290",
+   "https://en.wikipedia.org/wiki/Crown_jellyfish",
+   "https://en.wikipedia.org/wiki/Jellyfish",
+   "https://en.wikipedia.org/wiki/Scyphozoa",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135290"
+  ]
+ },
+ {
   "id": "nemopilema",
   "latin": "Nemopilema nomurai",
   "en": "Nomura's jellyfish",
@@ -2580,6 +3037,101 @@ window.SPECIES = [
    "https://archive.org/stream/medusaeofworld02mayo/medusaeofworld02mayo_djvu.txt",
    "https://en.wikipedia.org/wiki/Flower_hat_jelly",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=719740"
+  ]
+ },
+ {
+  "id": "pandea",
+  "latin": "Pandea rubra",
+  "en": "Red paper lantern jelly",
+  "group": "Hydrozoa",
+  "facts": {
+   "width_mm": {
+    "value": 100
+   },
+   "ratio": {
+    "value": 1.7
+   },
+   "tentacles": {
+    "value": 20,
+    "say": {
+     "en": "14 to 30 tentacles, 20 drawn",
+     "zh": "14 到 30 根触手，画了 20 根"
+    }
+   },
+   "colour": {
+    "value": "clear outer hood, deep red inside"
+   }
+  },
+  "aphia": 117799,
+  "kin": [
+   "Cnidaria",
+   "Hydrozoa",
+   "Anthoathecata",
+   "Pandeidae",
+   "Pandea",
+   "Pandea rubra"
+  ],
+  "words": {
+   "en": {
+    "name": "Red paper lantern jelly",
+    "tagline": "A deep-sea jellyfish with a clear, bell-shaped hood about 10 cm wide and 17 cm tall. Inside hangs a deep red mantle that can crumple up or open out like a paper lantern. Around the rim are 14 to 30 long tentacles, up to 6 times the body.",
+    "live": "In cold deep water of the North Pacific and North Atlantic, and also seen in the Southern Ocean near Japan. Most records come from 450 to 1000 m down.\n\nDown there it is dark, so it makes its own light: when something touches it, its body glows.",
+    "eat": "We found no source that says what it eats.",
+    "toxic": "Our sources do not mention anyone being hurt, and none says it is harmless. Like other hydrozoan jellyfish it has stinging cells on its tentacles.",
+    "colour": "clear outer hood, deep red inside"
+   },
+   "zh": {
+    "name": "红灯笼水母",
+    "tagline": "一种深海水母，透明的伞像一顶钟形帽，宽约 10 厘米、高 17 厘米。里面挂着一个深红色的内囊，可以皱缩起来，也可以像纸灯笼一样张开。伞边有 14 到 30 根长长的触手，最长可达身体的 6 倍。",
+    "live": "北太平洋和北大西洋又冷又深的水里，日本附近的南大洋里也看到过。记录大多来自 450 到 1000 米深的地方。\n\n那么深的地方很暗，所以它自己会发光：被碰到时，身体会亮起来。",
+    "eat": "它吃什么，我们没有找到资料。",
+    "toxic": "我们用的资料没有提到有人被它蜇伤，也没有说它完全无害。和其他水螅水母一样，它的触手上也有刺细胞。",
+    "colour": "外伞透明，里面深红",
+    "note": "这个中文名是我们按它“红色纸灯笼”的样子起的，资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 14,
+   "beat": 2.4,
+   "lobes": 20,
+   "lap": 0.04,
+   "bell": {
+    "colour": "#e4e8ec",
+    "light": 1.9
+   },
+   "gonads": {
+    "count": 8,
+    "at": 0.35,
+    "length": 0.9,
+    "width": 8,
+    "colour": "#a21818",
+    "light": 1
+   },
+   "tentacles": {
+    "length": 4.2,
+    "colour": "#c23a3a",
+    "light": 0.9,
+    "width": 1.1,
+    "flare": 0.35,
+    "uneven": 0.35,
+    "slots": 20,
+    "bulb": "#7a1414",
+    "bulbSize": 1.1
+   },
+   "mouth": {
+    "length": 1.6,
+    "radius": 0.7,
+    "colour": "#b01818",
+    "light": 1.1,
+    "end": {
+     "colour": "#6a0e0e",
+     "light": 0.9
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pandea_rubra",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117799"
   ]
  },
  {
@@ -2940,6 +3492,169 @@ window.SPECIES = [
   ]
  },
  {
+  "id": "poralia",
+  "latin": "Poralia rufescens",
+  "en": "Red deep-sea jelly",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 90
+   },
+   "ratio": {
+    "value": 1,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 30
+   },
+   "rhopalia": {
+    "value": 15
+   },
+   "colour": {
+    "value": "reddish"
+   }
+  },
+  "aphia": 135310,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Semaeostomeae",
+   "Ulmaridae",
+   "Poralia",
+   "Poralia rufescens"
+  ],
+  "words": {
+   "en": {
+    "name": "Red deep-sea jelly",
+    "tagline": "A reddish, almost round jelly with a bell about 9 cm across. Around the rim it has 30 slim tentacles and 15 small sense organs between them. The flaps along the rim are rectangular.",
+    "live": "In the deep sea around the world, mostly brought up from below 1,500 m. It has been found in the North Atlantic, the Southern Ocean, the Japan Trench and the eastern Pacific, and is quite common near Bermuda and the Bahamas.\n\nIt is very fragile, and most of the ones scientists have looked at were already torn. It gives off a blue light when disturbed.",
+    "eat": "We found no clear list of what it eats. Leatherback sea turtles, which eat jellyfish, have been seen biting off its tentacles and the soft parts inside.",
+    "toxic": "Our sources do not mention anyone being hurt, and none says it is harmless. It lives far below where people swim.",
+    "colour": "reddish"
+   },
+   "zh": {
+    "name": "红深海水母",
+    "tagline": "一只红色、近乎圆球的水母，伞大约 9 厘米宽。伞边有 30 根细触手，中间夹着 15 个小小的感觉器官。伞边的小瓣是长方形的。",
+    "live": "全世界的深海，大多是从 1,500 米以下捞上来的。北大西洋、南大洋、日本海沟和东太平洋都见过，百慕大和巴哈马附近相当常见。\n\n它非常脆弱，科学家见到的多半已经破损。被惊动时会发出蓝光。",
+    "eat": "它吃什么，我们没有找到明确的资料。以水母为主食的棱皮龟，曾被看到咬它的触手和体内柔软的部分。",
+    "toxic": "我们用的资料没有提到有人被它蜇伤，也没有说它完全无害。它住的地方比人游泳的地方深得多。",
+    "colour": "红色",
+    "note": "拉丁名 rufescens 的意思就是“偏红的”；这个中文名是我们按它的英文名和学名起的，资料库里还没有找到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 9,
+   "beat": 2.6,
+   "lobes": 30,
+   "lap": 0.08,
+   "bell": {
+    "colour": "#8a1a1a",
+    "light": 1.4
+   },
+   "tentacles": {
+    "length": 1.6,
+    "colour": "#c23a2e",
+    "light": 0.9,
+    "width": 0.6
+   },
+   "arms": {
+    "count": 4,
+    "length": 1.1,
+    "width": 0.22,
+    "colour": "#6b1414",
+    "light": 0.3
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Poralia_rufescens",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135310"
+  ]
+ },
+ {
+  "id": "rhacostoma",
+  "latin": "Rhacostoma atlanticum",
+  "en": "Lined water jelly",
+  "group": "Hydrozoa",
+  "facts": {
+   "width_mm": {
+    "value": 400
+   },
+   "ratio": {
+    "value": 0.25
+   },
+   "tentacles": {
+    "value": 100
+   },
+   "colour": {
+    "value": "transparent in the north, pink further south"
+   }
+  },
+  "aphia": 156967,
+  "kin": [
+   "Cnidaria",
+   "Hydrozoa",
+   "Leptothecata",
+   "Aequoreidae",
+   "Rhacostoma",
+   "Rhacostoma atlanticum"
+  ],
+  "words": {
+   "en": {
+    "name": "Lined water jelly",
+    "tagline": "A wide flat disc, 30 to 40 cm across and 3 to 4 times wider than it is tall. From its broad middle, 80 to 100 straight lines fan out to the edge.",
+    "live": "Along the Atlantic coastline of North America, and also off Colombia and the coasts of western and central Africa. In the north it looks clear in the water; further south the bell is tinted pink.",
+    "eat": "Other soft drifting animals. Like its family, it goes for larval fish, copepods and other zooplankton, and other jellyfish and comb jellies.",
+    "toxic": "Not known to be dangerous to people. No records of serious stings are reported for this species.",
+    "colour": "transparent in the north, pink further south"
+   },
+   "zh": {
+    "name": "大西洋线纹水母",
+    "tagline": "一只又宽又扁的碟子，直径 30 到 40 厘米，宽度是高度的 3 到 4 倍。从中间宽宽的胃出发，80 到 100 条直直的线一直伸到伞的边缘。",
+    "live": "北美洲大西洋沿岸都有它，也见于哥伦比亚以及西非和中非的海岸。北边的看起来是透明的；再往南一些，伞会带一点粉色。",
+    "eat": "别的软软的漂浮动物。和同科的水母一样，它吃鱼的幼体、桡足类和其他浮游动物，也吃其他水母和栉水母。",
+    "toxic": "目前没有记录说它对人有危险，没有严重蜇伤的报告。",
+    "colour": "北边透明，南边带粉",
+    "note": "资料库里还没有查到这一种的通用中文名；名字按英文 Lined Water Jellyfish 直译为“线纹水母”，加产地“大西洋”做种名。属名 Rhacostoma 在中文资料库里也还没有固定译名。"
+   }
+  },
+  "draw": {
+   "view": 18,
+   "beat": 3.4,
+   "flat": 1,
+   "bell": {
+    "colour": "#e8d6dc",
+    "light": 1.12
+   },
+   "canals": {
+    "count": 100,
+    "from": 0.18,
+    "to": 0.97,
+    "colour": "#c99cae",
+    "light": 0.4,
+    "width": 0.8
+   },
+   "tentacles": {
+    "length": 1.3,
+    "colour": "#d9b8c4",
+    "light": 0.55,
+    "width": 0.9,
+    "bulb": "#b06880",
+    "bulbSize": 2.5
+   },
+   "mouth": {
+    "length": 0.22,
+    "radius": 0.3,
+    "colour": "#d9a8bc",
+    "light": 0.18
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rhacostoma_atlanticum",
+   "https://en.wikipedia.org/wiki/Aequoreidae",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=156967"
+  ]
+ },
+ {
   "id": "rhizostoma",
   "latin": "Rhizostoma pulmo",
   "en": "Barrel jellyfish",
@@ -3145,6 +3860,108 @@ window.SPECIES = [
    "https://www.intechopen.com/chapters/60154",
    "https://zh.wikipedia.org/wiki/海蜇",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287187"
+  ]
+ },
+ {
+  "id": "sanderia",
+  "latin": "Sanderia malayensis",
+  "en": "Malayan jelly",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 80
+   },
+   "ratio": {
+    "value": 0.5,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 16
+   },
+   "arms": {
+    "value": 4
+   },
+   "colour": {
+    "value": "transparent, yellowish or tinged violet with reddish spots"
+   }
+  },
+  "aphia": 220478,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Semaeostomeae",
+   "Pelagiidae",
+   "Sanderia",
+   "Sanderia malayensis"
+  ],
+  "words": {
+   "en": {
+    "name": "Malayan jelly",
+    "tagline": "A small transparent bell, usually 3 to 8 cm wide and up to 13 cm, often yellowish or tinged violet with radiating rows of reddish spots. The rim carries 32 lappets and 16 long tentacles that alternate with 16 sense organs, and the top is studded with stinging warts.",
+    "live": "In warm, tropical waters of the Indo-Pacific region, from the Red Sea and Suez Canal across to Pakistan, Malaysia, the Philippines and Japan.\n\nIt has a complex life cycle: new polyps can bud off existing ones, and strobilation of the polyp releases little ephyrae that grow into the adult jelly.",
+    "eat": "Like other true jellyfish, it is a carnivore that feeds on planktonic organisms, crustaceans, small fish, and fish eggs and larvae. Its tentacles are armed with stinging cells which capture and subdue prey, and its four frilly oral arms then carry what they catch up to the mouth.",
+    "toxic": "Yes. It is a venomous species of jellyfish, and reports from the Persian Gulf describe severe stings with necrosis of the skin, as well as peripheral tissue necrosis. The venom has been little studied, but even a stranded one is best left alone.",
+    "colour": "transparent, yellowish or tinged violet with reddish spots"
+   },
+   "zh": {
+    "name": "马来水母",
+    "tagline": "一只小小的透明伞，通常宽 3 到 8 厘米，最大可到 13 厘米，常是淡黄色或略带紫色，身上有一排排放射状的红色斑点。伞缘有 32 片缺口和 16 根长触手，长触手与 16 个感觉器官交替排列，伞顶还布满蜇人的疣突。",
+    "live": "印度洋—太平洋一带温暖的热带水域，从红海和苏伊士运河，一直到巴基斯坦、马来西亚、菲律宾和日本。\n\n它的生活史很复杂：新的水螅体可以从旧的水螅体上出芽，水螅体横裂时还会释放出小小的碟状幼体，长大后变成成体水母。",
+    "eat": "和其他真水母一样，它是一种食肉动物，吃浮游动物、甲壳类、小鱼、以及鱼卵和鱼苗。它的触手上密布刺细胞，先抓住猎物把它制服，再由四条花边状的口腕把捕到的东西送到嘴边。",
+    "toxic": "有。它是一种有毒的水母，波斯湾一带的报告说它造成过严重的蜇伤，皮肤出现坏死，也会引起外周组织坏死。它的毒液还研究得不多，但就算是搁浅的也最好别碰。",
+    "colour": "透明，淡黄色或略带紫色，带红色斑点",
+    "note": "拉丁种名 malayensis 意为“马来的”，指模式标本的产地；资料库里还没有查到这一种的通用中文名，这里按学名直译为“马来水母”。"
+   }
+  },
+  "draw": {
+   "view": 14,
+   "beat": 3.1,
+   "lobes": 16,
+   "lap": 0.06,
+   "bell": {
+    "colour": "#e8e2b4",
+    "light": 1.3
+   },
+   "crown": {
+    "colour": "#d8c2e0",
+    "light": 1,
+    "to": 0.45
+   },
+   "warts": {
+    "count": 90,
+    "colour": "#b85070",
+    "light": 0.85
+   },
+   "marks": {
+    "count": 16,
+    "from": 0.28,
+    "to": 0.9,
+    "spread": 0.1,
+    "colour": "#c23850",
+    "light": 1.2,
+    "width": 1.1
+   },
+   "tentacles": {
+    "slots": 16,
+    "length": 4.2,
+    "colour": "#d4b06a",
+    "light": 0.9,
+    "width": 1.1,
+    "uneven": 0.3
+   },
+   "arms": {
+    "count": 4,
+    "length": 2.8,
+    "width": 0.22,
+    "colour": "#e6d4ee",
+    "light": 0.55
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sanderia_malayensis",
+   "https://en.wikipedia.org/wiki/Semaeostomeae",
+   "https://en.wikipedia.org/wiki/Jellyfish",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220478"
   ]
  },
  {
@@ -3397,6 +4214,92 @@ window.SPECIES = [
    "https://animaldiversity.org/accounts/Stomolophus_meleagris/",
    "https://en.wikipedia.org/wiki/Stomolophus_meleagris",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=291140"
+  ]
+ },
+ {
+  "id": "stygiomedusa",
+  "latin": "Stygiomedusa gigantea",
+  "en": "Giant phantom jelly",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 1000
+   },
+   "ratio": {
+    "value": 0.5,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 4
+   },
+   "arm_length_m": {
+    "value": 10
+   },
+   "colour": {
+    "value": "red-orange under visible light"
+   }
+  },
+  "aphia": 135311,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Semaeostomeae",
+   "Ulmaridae",
+   "Stygiomedusa",
+   "Stygiomedusa gigantea"
+  ],
+  "words": {
+   "en": {
+    "name": "Giant phantom jelly",
+    "tagline": "A giant deep-sea jellyfish, with a bell up to 1 m across and four paddle-like oral arms up to 10 m long. It has no stinging tentacles.",
+    "live": "In the ocean's midnight zone and twilight zone, believed to be widespread in the deep sea around the world, except the Arctic Ocean. The first one was collected in 1899, but it was not recognised as a species until 1959. With only around 118 sightings in 110 years, it is a jellyfish that is rarely seen.",
+    "eat": "Plankton and small fish. It has no stinging tentacles; instead, it folds its four long paddle-like arms around the food to trap and engulf it.",
+    "toxic": "Our sources do not mention anyone being stung by it. It lives in the deep sea, far below where people swim.",
+    "colour": "red-orange under visible light, otherwise invisible in the dark"
+   },
+   "zh": {
+    "name": "幽灵巨水母",
+    "tagline": "一只巨大的深海水母，伞最宽 1 米，下面挂着四条桨状的口腕，最长可达 10 米。它没有蜇人的触手。",
+    "live": "在大洋的午夜带和暮光带里，据信除北冰洋外，全世界的深海都有分布。第一只在 1899 年被采到，但直到 1959 年才被确认为一个独立的种。110 年里只有大约 118 次目击记录，所以它很少被人看到。",
+    "eat": "浮游生物和小鱼。它没有蜇人的触手，而是用四条长长的桨状口腕把食物裹起来，抓住并吞下。",
+    "toxic": "我们用的资料没有提到有人被它蜇伤。它住的地方比人游泳的地方深得多。",
+    "colour": "在可见光下呈红橙色，在深海黑暗里几乎看不见",
+    "note": "“幽灵巨水母”这个中文名是我们按英文俗名 “giant phantom jelly” 起的；资料库里还没有查到这一种的通用中文名。它所在的属叫“幽灵水母属”（新拟），科叫“游船水母科”（新拟）。"
+   }
+  },
+  "draw": {
+   "view": 16,
+   "beat": 5,
+   "lobes": 12,
+   "lap": 0.06,
+   "bell": {
+    "colour": "#6a1818",
+    "light": 1
+   },
+   "canals": {
+    "count": 12,
+    "from": 0.1,
+    "to": 0.95,
+    "colour": "#8a2222",
+    "light": 0.5,
+    "width": 1,
+    "net": 0
+   },
+   "arms": {
+    "count": 4,
+    "length": 4.8,
+    "width": 0.5,
+    "colour": "#8a1f1f",
+    "light": 0.35
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stygiomedusa",
+   "https://en.wikipedia.org/wiki/Semaeostomeae",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135311"
   ]
  },
  {
