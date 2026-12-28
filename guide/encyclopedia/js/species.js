@@ -45,7 +45,13 @@ window.NAMES_ZH = {
  "Narcomedusae": "筐水母目",
  "Mastigiidae": "硝水母科",
  "Mastigias": "硝水母属",
- "Olindias": "花笠水母属"
+ "Olindias": "花笠水母属",
+ "Cassiopeidae": "倒立水母科",
+ "Cassiopea": "倒立水母属",
+ "Drymonematidae": "粉大水母科",
+ "Drymonema": "粉大水母属",
+ "Lychnorhizidae": "灯根水母科",
+ "Lychnorhiza": "灯根水母属"
 };
 window.SPECIES = [
  {
@@ -266,7 +272,9 @@ window.SPECIES = [
   "draw": {
    "view": 11,
    "beat": 2.3,
-   "knob": 0.1,
+   "point": 0.28,
+   "knob": 0.12,
+   "lap": 0.03,
    "bell": {
     "colour": "#d5cfdc",
     "light": 1
@@ -279,16 +287,17 @@ window.SPECIES = [
     "light": 0.35
    },
    "tentacles": {
-    "length": 1.3,
+    "length": 1.1,
     "colour": "#f58aa0",
     "light": 0.55,
-    "flare": 0.35
+    "flare": 0.2,
+    "width": 0.6
    },
    "gonads": {
     "count": 8,
-    "at": 0.24,
-    "length": 1,
-    "width": 5,
+    "at": 0.22,
+    "length": 0.28,
+    "width": 2.2,
     "colour": "#f3e3df",
     "light": 0.5
    },
@@ -578,19 +587,15 @@ window.SPECIES = [
     "bulb": "#d0602e",
     "bulbSize": 2.6
    },
-   "gonads": {
-    "count": 4,
-    "at": 0.14,
-    "length": 0.55,
-    "width": 11,
-    "colour": "#c0552e",
-    "light": 0.5
-   },
    "mouth": {
-    "length": 0.95,
-    "radius": 0.2,
-    "colour": "#a8482a",
-    "light": 0.24
+    "length": 0.45,
+    "radius": 0.28,
+    "colour": "#8a2a1e",
+    "light": 0.55,
+    "end": {
+     "colour": "#5a1a12",
+     "light": 0.5
+    }
    }
   },
   "sources": [
@@ -696,6 +701,95 @@ window.SPECIES = [
    "https://en.wikipedia.org/wiki/Carukia_barnesi",
    "https://animaldiversity.org/accounts/Carukia_barnesi/",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289574"
+  ]
+ },
+ {
+  "id": "cassiopea",
+  "latin": "Cassiopea xamachana",
+  "en": "Upside-down jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 250
+   },
+   "ratio": {
+    "value": 0.3
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 8
+   },
+   "colour": {
+    "value": "bluish-grey or bluish-green"
+   }
+  },
+  "aphia": 287172,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Rhizostomeae",
+   "Cassiopeidae",
+   "Cassiopea",
+   "Cassiopea xamachana"
+  ],
+  "words": {
+   "en": {
+    "name": "Upside-down jellyfish",
+    "tagline": "Lives the wrong way up. Its saucer-shaped bell, up to 25 cm wide, rests on the seabed, and 8 frilly branched arms reach upward into the sunlight. Tiny algae inside those arms make its food.",
+    "live": "In warm shallow water of the Caribbean and the tropical western Atlantic, in sheltered bays, lagoons and mangrove roots with muddy or sandy bottoms. It gathers in dense bunches where the sun reaches, so its algae can work.\n\nIt beats its bell only now and then, just enough to move a short distance and settle again.",
+    "eat": "Most of its food is made inside it by tiny algae that live in its tissue and turn sunlight into food. Its arms also catch and sting small drifting animals.",
+    "toxic": "Mildly. Touching it, or swimming near it in still water, can bring an itchy rash: it releases small packets of stinging cells into the water, which is why some people call it \"stinging water\".",
+    "colour": "bluish-grey or bluish-green"
+   },
+   "zh": {
+    "name": "倒立水母",
+    "tagline": "过着倒立的生活。碟形的伞最宽 25 厘米，贴在海底上，8 条分叉带褶的口腕朝着阳光伸上去。口腕里的微小藻类给它做食物。",
+    "live": "加勒比海和热带西大西洋的温暖浅水里，待在平静的海湾、泻湖和红树林的根下，底质是泥或沙。它密密地聚在阳光照得到的地方，这样它身体里的藻类才能工作。\n\n它只是偶尔拍一下伞，把自己挪一小段，再重新坐下来。",
+    "eat": "大部分食物是它身体里的微小藻类做的，它们把阳光变成食物。口腕也会抓住并蜇死路过的小动物。",
+    "toxic": "比较轻。碰到它，或在它附近的平静水里游泳，会起一种痒痒的疹子：它会把一小团一小团刺细胞放到水里，所以有些人把那种水叫“蜇人的水”。",
+    "colour": "蓝灰或蓝绿色",
+    "note": "这个中文名是“倒立水母”——它所在的属也常用这个名字；按拉丁学名直译是“牙买加倒立水母”。资料库里还没有查到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 4,
+   "beat": 3.2,
+   "flat": 1,
+   "lobes": 16,
+   "lap": 0.03,
+   "bell": {
+    "colour": "#8c9c70",
+    "light": 1.1
+   },
+   "canals": {
+    "count": 16,
+    "from": 0.2,
+    "to": 0.9,
+    "colour": "#5a6a44",
+    "light": 0.5,
+    "net": 1
+   },
+   "arms": {
+    "thick": 1,
+    "count": 8,
+    "at": 0.2,
+    "up": 1,
+    "length": 1.9,
+    "width": 0.26,
+    "colour": "#7f9a84",
+    "light": 0.3,
+    "club": {
+     "colour": "#b8d8d8",
+     "light": 0.9
+    }
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cassiopea_xamachana",
+   "https://en.wikipedia.org/wiki/Rhizostomeae",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287172"
   ]
  },
  {
@@ -984,6 +1078,91 @@ window.SPECIES = [
   ]
  },
  {
+  "id": "chrysaora",
+  "latin": "Chrysaora fuscescens",
+  "en": "Pacific sea nettle",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 500
+   },
+   "ratio": {
+    "value": 0.55,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 24
+   },
+   "arms": {
+    "value": 4
+   },
+   "colour": {
+    "value": "golden-brown with a reddish tint"
+   }
+  },
+  "aphia": 287206,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Semaeostomeae",
+   "Pelagiidae",
+   "Chrysaora",
+   "Chrysaora fuscescens"
+  ],
+  "words": {
+   "en": {
+    "name": "Pacific sea nettle",
+    "tagline": "An amber bell about 50 cm wide, with 24 long maroon tentacles and 4 long spiralling arms of pale pinkish-white. Together they can trail 4 metres behind it.",
+    "live": "In the cool water of the northeastern Pacific, from British Columbia down to Point Conception in California. It drifts with the currents, often forms great aggregations near the shore in summer and autumn.\n\nWhen it pulses its bell it sends the long curtain of tentacles and arms straight behind it.",
+    "eat": "A wide mix: tiny drifting animals, small crustaceans, salps, drifting snails, fish eggs and larvae, and smaller jellyfish, caught by the trailing tentacles and passed to the mouth by the oral arms.",
+    "toxic": "Mild. The sting feels itchy or slightly painful but is rarely dangerous. Do not touch; a dead one on the beach can still sting.",
+    "colour": "golden-brown with a reddish tint"
+   },
+   "zh": {
+    "name": "太平洋金水母",
+    "tagline": "琥珀色的伞，大约 50 厘米宽，下面有 24 根暗红色的长触手和 4 条粉白色的螺旋长腕。加在一起可以在身后拖出 4 米。",
+    "live": "东北太平洋凉凉的水里，从不列颠哥伦比亚一直到加州的康塞普森角。它随海流漂着，夏天和秋天常在海岸附近聚成一大群。\n\n伞一跳动，身后那一帘触手和口腕就直直地跟过来。",
+    "eat": "吃得很杂：微小的浮游动物、小型甲壳动物、海樽、浮游腹足类、鱼卵和鱼苗，还有更小的水母。拖着的触手先抓住，再由口腕交到嘴边。",
+    "toxic": "比较轻。被蜇是痒或者有一点疼，一般没有危险。不要碰；沙滩上的死水母也还会蜇人。",
+    "colour": "金褐色，略带红色",
+    "note": "这个中文名是按它所在的属“金水母属”和它的分布“太平洋”起的；资料库里还没有查到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 10,
+   "beat": 3.4,
+   "lobes": 16,
+   "lap": 0.07,
+   "bell": {
+    "colour": "#c67a1a",
+    "light": 1.4
+   },
+   "crown": {
+    "colour": "#e0a24a",
+    "light": 1,
+    "to": 0.5
+   },
+   "tentacles": {
+    "length": 4.6,
+    "colour": "#7a2a1e",
+    "light": 0.5,
+    "width": 0.7
+   },
+   "arms": {
+    "count": 4,
+    "length": 2.6,
+    "width": 0.42,
+    "colour": "#e8bfb0",
+    "light": 0.55
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chrysaora_fuscescens",
+   "https://en.wikipedia.org/wiki/Semaeostomeae",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287206"
+  ]
+ },
+ {
   "id": "cotylorhiza",
   "latin": "Cotylorhiza tuberculata",
   "en": "Fried egg jellyfish",
@@ -1181,6 +1360,9 @@ window.SPECIES = [
    },
    "colour": {
     "value": "brick red to purple; yellow-brown when small"
+   },
+   "arms": {
+    "value": 4
    }
   },
   "aphia": 135301,
@@ -1227,7 +1409,7 @@ window.SPECIES = [
     "light": 0.5
    },
    "arms": {
-    "count": 6,
+    "count": 4,
     "length": 1.7,
     "width": 0.34,
     "colour": "#a63a34",
@@ -1236,6 +1418,7 @@ window.SPECIES = [
   },
   "sources": [
    "https://inverts.wallawalla.edu/Cnidaria/Class-Scyphozoa/Order-Semaeostomeae/Family-Cyaneidae/Cyanea_capillata.html",
+   "https://en.wikipedia.org/wiki/Semaeostomeae",
    "https://en.wikipedia.org/wiki/Lion's_mane_jellyfish",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135301"
   ]
@@ -1324,6 +1507,103 @@ window.SPECIES = [
   ]
  },
  {
+  "id": "drymonema",
+  "latin": "Drymonema dalmatinum",
+  "en": "Big pink jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 1000
+   },
+   "ratio": {
+    "value": 0.5,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 1500,
+    "guess": true,
+    "say": {
+     "en": "many hundreds of tentacles; 1500 drawn",
+     "zh": "成千上万的触手；画了 1500 根"
+    }
+   },
+   "arms": {
+    "value": 4
+   },
+   "colour": {
+    "value": "pale pink to golden brown"
+   }
+  },
+  "aphia": 135303,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Semaeostomeae",
+   "Drymonematidae",
+   "Drymonema",
+   "Drymonema dalmatinum"
+  ],
+  "words": {
+   "en": {
+    "name": "Big pink jellyfish",
+    "tagline": "A giant pink jellyfish, with a bell up to 1 m wide and a thick curtain of clear tentacles beneath it. It drifts slowly in the open sea and eats moon jellies.",
+    "live": "In the middle of the Atlantic Ocean and the Mediterranean Sea. It has also been reported in the Caribbean, and its relatives form big dangerous blooms in the Gulf of Mexico.\n\nIt is a slow drifter and lets the long tentacles do the work: whatever they touch is caught.",
+    "eat": "Mostly moon jellies. The pink meanies hang in the water and let moon jellies drift into their trailing tentacles.",
+    "toxic": "Yes, strongly. The tentacles sting hard, and its blooms are counted as dangerous where they reach the coast. Do not touch, and get medical help after a large sting.",
+    "colour": "pale pink to golden brown"
+   },
+   "zh": {
+    "name": "粉红大水母",
+    "tagline": "一只巨大的粉色水母，伞最宽 1 米，下面挂着一帘透明的触手。它在开阔的海里慢慢漂着，吃月亮水母。",
+    "live": "大西洋中部和地中海。加勒比海也有记录；它的近亲在墨西哥湾可以形成很大、很危险的一群。\n\n它慢慢漂着，让长长的触手去抓东西：碰到就抓住。",
+    "eat": "主要吃月亮水母。粉色大恶棍停在水里，让月亮水母自己漂进它垂下来的触手里。",
+    "toxic": "有，而且比较强。触手蜇得很重，它的大群到了海岸附近就算危险。不要碰；被大面积蜇到要去看医生。",
+    "colour": "淡粉到金褐色",
+    "note": "这个中文名是我们按英文俗名“pink meanie / big pink jellyfish”起的；资料库里还没有查到这一种的通用中文名。它所在的属叫“粉大水母属”（新拟）。"
+   }
+  },
+  "draw": {
+   "view": 14,
+   "beat": 4.6,
+   "lobes": 16,
+   "lap": 0.09,
+   "bell": {
+    "colour": "#f7b6c4",
+    "light": 1.4
+   },
+   "canals": {
+    "count": 16,
+    "from": 0.08,
+    "to": 0.96,
+    "colour": "#e59aa8",
+    "light": 0.6,
+    "net": 1
+   },
+   "tentacles": {
+    "clusters": 8,
+    "at": 0.72,
+    "length": 4.2,
+    "colour": "#f2a8b8",
+    "light": 0.65,
+    "width": 0.6,
+    "flare": 0.6
+   },
+   "arms": {
+    "count": 4,
+    "length": 2.4,
+    "width": 0.42,
+    "colour": "#e88aa0",
+    "light": 0.4
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Drymonema_dalmatinum",
+   "https://en.wikipedia.org/wiki/Semaeostomeae",
+   "https://en.wikipedia.org/wiki/Drymonema",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135303"
+  ]
+ },
+ {
   "id": "gonionemus",
   "latin": "Gonionemus vertens",
   "en": "Clinging jellyfish",
@@ -1373,31 +1653,40 @@ window.SPECIES = [
    "view": 60,
    "beat": 2.5,
    "bell": {
-    "colour": "#c6d9bf",
-    "light": 1
+    "colour": "#dfeadd",
+    "light": 1.15
    },
    "canals": {
     "count": 4,
     "from": 0,
     "to": 0.92,
-    "colour": "#f2662a",
-    "light": 1.3,
-    "width": 4,
-    "wavy": 0.1
+    "colour": "#6b2a1f",
+    "light": 1.1,
+    "width": 1.6,
+    "wavy": 0.05
+   },
+   "gonads": {
+    "count": 4,
+    "sets": 4,
+    "at": 0.55,
+    "length": 0.32,
+    "width": 0.07,
+    "colour": "#8a2a2a",
+    "light": 1.2
    },
    "tentacles": {
     "length": 1.5,
-    "colour": "#dcd3a4",
-    "light": 0.6,
+    "colour": "#e8e2c4",
+    "light": 0.7,
     "beads": 0.15,
     "flare": 1,
-    "bulb": "#d9b25e"
+    "bulb": "#c44a2a"
    },
    "mouth": {
     "length": 0.35,
     "radius": 0.13,
-    "colour": "#c89a66",
-    "light": 0.12
+    "colour": "#8a3a2a",
+    "light": 0.3
    }
   },
   "sources": [
@@ -1555,12 +1844,12 @@ window.SPECIES = [
    },
    "marks": {
     "count": 16,
-    "from": 0.42,
+    "from": 0.18,
     "to": 0.97,
     "spread": 0,
     "colour": "#8a4513",
     "light": 1.5,
-    "width": 2.2
+    "width": 2.6
    },
    "warts": {
     "count": 60,
@@ -1576,11 +1865,11 @@ window.SPECIES = [
     "light": 0.5
    },
    "tentacles": {
-    "length": 0.24,
+    "length": 0.08,
     "colour": "#ffd9a0",
     "light": 1.5,
-    "width": 1.6,
-    "flare": 0.4,
+    "width": 1.2,
+    "flare": 0.2,
     "stiff": 1
    },
    "mouth": {
@@ -1699,6 +1988,96 @@ window.SPECIES = [
   "sources": [
    "https://ns-zooplankton.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=131848",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117568"
+  ]
+ },
+ {
+  "id": "lychnorhiza",
+  "latin": "Lychnorhiza lucerna",
+  "en": "Lamp jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 450
+   },
+   "ratio": {
+    "value": 0.55,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 8
+   },
+   "colour": {
+    "value": "pale buff with irregular streaks of light brown"
+   }
+  },
+  "aphia": 290320,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Rhizostomeae",
+   "Lychnorhizidae",
+   "Lychnorhiza",
+   "Lychnorhiza lucerna"
+  ],
+  "words": {
+   "en": {
+    "name": "Lamp jellyfish",
+    "tagline": "A pale, milky bell with light brown streaks, up to 45 cm across. It has no tentacles; 8 thick frilly arms hang below, about two-thirds as long as the bell is wide.",
+    "live": "In the shallow coastal water of the southwest Atlantic, from French Guiana south to Buenos Aires in Argentina. It is the most common large jellyfish of those coasts.\n\nIt beats steadily with the arm bunch trailing straight down.",
+    "eat": "Small drifting animals. It has no one big mouth: the water is pulled past many tiny mouths along the thick arms, each keeping its catch.",
+    "toxic": "Mild. In parts of South America it is caught and prepared as food, like edible jellyfish in East Asia.",
+    "colour": "pale buff with irregular streaks of light brown"
+   },
+   "zh": {
+    "name": "斑纹灯水母",
+    "tagline": "一只乳白色的伞，有浅褐色的条纹，最宽 45 厘米。它没有触手；下面挂着 8 条粗粗的带褶口腕，长约为伞宽的三分之二。",
+    "live": "西南大西洋的浅海，从法属圭亚那向南一直到阿根廷的布宜诺斯艾利斯。它是那片海岸最常见的大水母。\n\n它稳稳地跳动，一束口腕笔直地垂在下面。",
+    "eat": "微小的浮游动物。它没有一张大嘴：水被拉过粗粗的口腕上许多小小的嘴，每张小嘴各自留住自己抓到的东西。",
+    "toxic": "比较轻。在南美一些地方，人们把它捕来处理成食物，就像东亚的食用水母一样。",
+    "colour": "乳白色，有浅褐色条纹",
+    "note": "这个中文名是我们按拉丁名“lucerna（灯）”和它身上的条纹起的；所在的属叫“灯水母属”（新拟），科叫“灯水母科”。资料库里还没有查到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 8,
+   "beat": 3.8,
+   "lobes": 16,
+   "lap": 0.08,
+   "bell": {
+    "colour": "#f2eadd",
+    "light": 1.5
+   },
+   "marks": {
+    "count": 10,
+    "from": 0.08,
+    "to": 0.9,
+    "spread": 0,
+    "colour": "#8e6a46",
+    "light": 1,
+    "width": 1.2
+   },
+   "rim": {
+    "colour": "#5c3a1e",
+    "light": 0.7
+   },
+   "arms": {
+    "thick": 1,
+    "count": 8,
+    "at": 0.28,
+    "length": 1.6,
+    "width": 0.26,
+    "colour": "#9a7b5a",
+    "light": 0.55,
+    "buttons": 1
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lychnorhiza_lucerna",
+   "https://en.wikipedia.org/wiki/Rhizostomeae",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290320"
   ]
  },
  {
@@ -2603,8 +2982,18 @@ window.SPECIES = [
    "lobes": 16,
    "lap": 0.05,
    "bell": {
-    "colour": "#e8523f",
-    "light": 1.9
+    "colour": "#ecdccb",
+    "light": 1.6
+   },
+   "crown": {
+    "colour": "#d46a5c",
+    "light": 1.1,
+    "to": 0.55
+   },
+   "warts": {
+    "count": 70,
+    "colour": "#c05a4e",
+    "light": 0.9
    },
    "collar": {
     "thick": 1,
