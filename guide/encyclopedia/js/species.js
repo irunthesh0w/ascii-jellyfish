@@ -51,7 +51,11 @@ window.NAMES_ZH = {
  "Drymonematidae": "粉大水母科",
  "Drymonema": "粉大水母属",
  "Lychnorhizidae": "灯根水母科",
- "Lychnorhiza": "灯根水母属"
+ "Lychnorhiza": "灯根水母属",
+ "Carukiidae": "马洛水母科",
+ "Malo": "马洛水母属",
+ "Leptobrachidae": "丝带水母科",
+ "Thysanostoma": "丝带水母属"
 };
 window.SPECIES = [
  {
@@ -754,7 +758,7 @@ window.SPECIES = [
    }
   },
   "draw": {
-   "view": 4,
+   "view": 2,
    "beat": 3.2,
    "flat": 1,
    "lobes": 16,
@@ -776,10 +780,11 @@ window.SPECIES = [
     "count": 8,
     "at": 0.2,
     "up": 1,
-    "length": 1.9,
+    "length": 2.4,
     "width": 0.26,
     "colour": "#7f9a84",
     "light": 0.3,
+    "taper": 1,
     "club": {
      "colour": "#b8d8d8",
      "light": 0.9
@@ -1151,9 +1156,9 @@ window.SPECIES = [
    "arms": {
     "count": 4,
     "length": 2.6,
-    "width": 0.42,
-    "colour": "#e8bfb0",
-    "light": 0.55
+    "width": 0.5,
+    "colour": "#f2d8cc",
+    "light": 0.9
    }
   },
   "sources": [
@@ -1568,14 +1573,14 @@ window.SPECIES = [
    "lobes": 16,
    "lap": 0.09,
    "bell": {
-    "colour": "#f7b6c4",
-    "light": 1.4
+    "colour": "#e895ad",
+    "light": 1.2
    },
    "canals": {
     "count": 16,
     "from": 0.08,
     "to": 0.96,
-    "colour": "#e59aa8",
+    "colour": "#d6879a",
     "light": 0.6,
     "net": 1
    },
@@ -1583,7 +1588,7 @@ window.SPECIES = [
     "clusters": 8,
     "at": 0.72,
     "length": 4.2,
-    "colour": "#f2a8b8",
+    "colour": "#e294a8",
     "light": 0.65,
     "width": 0.6,
     "flare": 0.6
@@ -1592,7 +1597,7 @@ window.SPECIES = [
     "count": 4,
     "length": 2.4,
     "width": 0.42,
-    "colour": "#e88aa0",
+    "colour": "#d47a93",
     "light": 0.4
    }
   },
@@ -1940,7 +1945,7 @@ window.SPECIES = [
   "draw": {
    "view": 22,
    "beat": 2,
-   "lobes": 8,
+   "lobes": 4,
    "lap": 0.02,
    "bell": {
     "colour": "#d5ecea",
@@ -1963,6 +1968,7 @@ window.SPECIES = [
     "light": 0.42
    },
    "tentacles": {
+    "slots": 4,
     "turn": 0.45,
     "length": 2.4,
     "colour": "#ff7f9f",
@@ -2078,6 +2084,111 @@ window.SPECIES = [
    "https://en.wikipedia.org/wiki/Lychnorhiza_lucerna",
    "https://en.wikipedia.org/wiki/Rhizostomeae",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290320"
+  ]
+ },
+ {
+  "id": "malo",
+  "latin": "Malo kingi",
+  "en": "Common kingslayer",
+  "group": "Cubozoa",
+  "facts": {
+   "width_mm": {
+    "value": 20,
+    "guess": true,
+    "say": {
+     "en": "bell about 20 mm wide, 31 mm tall",
+     "zh": "伞宽约 20 毫米、高 31 毫米"
+    }
+   },
+   "ratio": {
+    "value": 1.55,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 4,
+    "guess": true
+   },
+   "colour": {
+    "value": "transparent, colourless, with light purple warts"
+   }
+  },
+  "aphia": 567183,
+  "kin": [
+   "Cnidaria",
+   "Cubozoa",
+   "Carybdeida",
+   "Carukiidae",
+   "Malo",
+   "Malo kingi"
+  ],
+  "words": {
+   "en": {
+    "name": "Common kingslayer",
+    "tagline": "A tiny see-through box jellyfish, with a bell 31 mm tall and dotted with pale purple warts. It has one long tentacle at each of four corners. Its sting is very serious.",
+    "live": "In warm coastal water of northern Australia. First known from Queensland, where most reported cases have been.\n\nIt drifts slowly and is very hard to see because the bell is clear.",
+    "eat": "Small drifting animals, caught by the four corner tentacles. We found no source for what wild adults eat.",
+    "toxic": "Yes, badly. It causes Irukandji syndrome: severe pain, vomiting and a quick rise in blood pressure, coming on after a delay. In 2002 a US tourist, Robert King, died in Queensland after being stung by one; the species was named after him. Do not swim where they are known, and go to hospital at once after any sting.",
+    "colour": "transparent, colourless, with light purple warts"
+   },
+   "zh": {
+    "name": "杀手马洛水母",
+    "tagline": "一只极小的透明箱形水母，伞高 31 毫米，上面点着浅紫色的疣。四个角各挂着一根长触手。蜇伤非常严重。",
+    "live": "澳大利亚北部的温暖近岸水里。最早在昆士兰被发现，大多数被蜇的病例也在那里。\n\n它漂得很慢，而且因为伞是透明的，很难看见。",
+    "eat": "小小的浮游动物，靠四个角的触手抓住。野外的成体吃什么，我们还没有找到资料。",
+    "toxic": "有，而且很严重。它会引起伊鲁坎吉综合征：剧痛、呕吐、血压急速升高，而且常在被蜇一段时间后才发作。2002 年，一名美国游客 Robert King 在昆士兰被它蜇后身亡，这个种就是以他命名的。听说当地有它，就不要下水；一旦被蜇，马上去医院。",
+    "colour": "透明无色，带浅紫色的疣",
+    "note": "这个中文名是我们按英文俗名 common kingslayer 起的；属名 Malo 按拉丁名音译。资料库里还没有查到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 10,
+   "beat": 2.8,
+   "box": 0.5,
+   "lobes": 4,
+   "lap": 0.02,
+   "bell": {
+    "colour": "#dfe8ee",
+    "light": 1.6
+   },
+   "warts": {
+    "count": 80,
+    "colour": "#b89ed2",
+    "light": 0.9
+   },
+   "eyes": {
+    "count": 4,
+    "at": 0.8,
+    "colour": "#ffffff",
+    "light": 1.4,
+    "size": 1.8
+   },
+   "tentacles": {
+    "corners": 4,
+    "length": 2.2,
+    "colour": "#d8d8e4",
+    "light": 0.75,
+    "width": 1.1,
+    "flare": 0.2,
+    "uneven": 0.15,
+    "stalk": {
+     "single": 1,
+     "length": 0.25,
+     "width": 3.5,
+     "colour": "#cfd4e0",
+     "light": 0.65,
+     "flare": 0.7
+    }
+   },
+   "mouth": {
+    "length": 0.3,
+    "radius": 0.1,
+    "colour": "#aa8ec8",
+    "light": 0.5
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Malo_kingi",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=567183"
   ]
  },
  {
@@ -2322,8 +2433,8 @@ window.SPECIES = [
    "beat": 2.1,
    "lobes": 16,
    "lap": 0.02,
-   "point": 0.55,
-   "knob": 0.34,
+   "point": 0.42,
+   "knob": 0.22,
    "bell": {
     "colour": "#dfe3ea",
     "light": 1.75
@@ -2603,27 +2714,35 @@ window.SPECIES = [
    "beat": 3.8,
    "point": 0.55,
    "groove": 0.5,
-   "lobes": 8,
+   "lobes": 12,
    "lap": 0.12,
    "bell": {
-    "colour": "#d9928a",
+    "colour": "#e8ecef",
     "light": 1.7
    },
    "tentacles": {
     "length": 2.5,
-    "colour": "#e0685c",
-    "light": 1.7,
+    "colour": "#6b2a21",
+    "light": 1.1,
     "width": 3,
     "flare": 0.42,
     "up": 1,
     "slots": 16,
     "uneven": 0.12
    },
+   "gonads": {
+    "count": 12,
+    "at": 0.55,
+    "length": 0.55,
+    "width": 1.6,
+    "colour": "#5a1f18",
+    "light": 0.9
+   },
    "mouth": {
     "length": 1.75,
     "radius": 0.4,
-    "colour": "#b3231c",
-    "light": 0.17
+    "colour": "#5a1f18",
+    "light": 0.35
    }
   },
   "sources": [
@@ -2701,13 +2820,11 @@ window.SPECIES = [
     "colour": "#f0ead0",
     "light": 0.35
    },
-   "gonads": {
-    "count": 34,
-    "at": 0.22,
-    "length": 0.26,
-    "width": 8,
-    "colour": "#ffc21f",
-    "light": 0.42
+   "crown": {
+    "colour": "#f2c531",
+    "light": 0.95,
+    "to": 0.32,
+    "rise": 0.03
    },
    "tentacles": {
     "clusters": 16,
@@ -3280,6 +3397,93 @@ window.SPECIES = [
    "https://animaldiversity.org/accounts/Stomolophus_meleagris/",
    "https://en.wikipedia.org/wiki/Stomolophus_meleagris",
    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=291140"
+  ]
+ },
+ {
+  "id": "thysanostoma",
+  "latin": "Thysanostoma loriferum",
+  "en": "Ribbon jellyfish",
+  "group": "Scyphozoa",
+  "facts": {
+   "width_mm": {
+    "value": 120,
+    "guess": true
+   },
+   "ratio": {
+    "value": 0.5,
+    "guess": true
+   },
+   "tentacles": {
+    "value": 0
+   },
+   "arms": {
+    "value": 8
+   },
+   "colour": {
+    "value": "pale bell with long purple ribbon arms"
+   }
+  },
+  "aphia": 220488,
+  "kin": [
+   "Cnidaria",
+   "Scyphozoa",
+   "Rhizostomeae",
+   "Leptobrachidae",
+   "Thysanostoma",
+   "Thysanostoma loriferum"
+  ],
+  "words": {
+   "en": {
+    "name": "Ribbon jellyfish",
+    "tagline": "A middle-sized bell, pale and translucent, from which 8 long thin purple ribbons hang far below. The arms can reach several bell-widths down.",
+    "live": "Warm Indo-Pacific water. Known from the Philippines, the Malay Archipelago and Hawaii.\n\nIt drifts slowly with the currents and the 8 ribbon arms stream straight down behind the bell.",
+    "eat": "Small drifting animals, drawn in through many tiny mouths along the ribbon arms. It has no one big mouth.",
+    "toxic": "Mild. Swimmers who have brushed one describe a light sting; not well studied.",
+    "colour": "pale translucent bell with long purple ribbon arms"
+   },
+   "zh": {
+    "name": "紫丝带水母",
+    "tagline": "一只中等大小的伞，颜色淡、半透明，下面挂着 8 条又长又细的紫色丝带。口腕可以垂下伞宽的好几倍。",
+    "live": "印度洋–太平洋的温暖海水里。菲律宾、马来群岛和夏威夷都有记录。\n\n它随着海流慢慢漂着，8 条丝带状的口腕笔直地垂在伞下面。",
+    "eat": "小小的浮游动物，被口腕上许多小小的嘴吸进去。它没有一张大嘴。",
+    "toxic": "比较轻。碰到过的游泳者说是轻微的蜇感，研究得还不多。",
+    "colour": "半透明的伞，长长的紫色丝带状口腕",
+    "note": "这个中文名是我们按它的长紫色丝带状口腕起的；资料库里还没有查到这一种的通用中文名。"
+   }
+  },
+  "draw": {
+   "view": 10,
+   "beat": 3.6,
+   "lobes": 16,
+   "lap": 0.05,
+   "bell": {
+    "colour": "#e8eef2",
+    "light": 1.5
+   },
+   "canals": {
+    "count": 16,
+    "from": 0.08,
+    "to": 0.9,
+    "colour": "#b8c2cc",
+    "light": 0.5,
+    "net": 1
+   },
+   "arms": {
+    "thick": 1,
+    "count": 8,
+    "at": 0.28,
+    "length": 3,
+    "width": 0.17,
+    "colour": "#5e2a6a",
+    "light": 0.7,
+    "smooth": 1,
+    "taper": 1
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rhizostomeae",
+   "https://en.wikipedia.org/wiki/Thysanostoma_loriferum",
+   "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220488"
   ]
  },
  {
